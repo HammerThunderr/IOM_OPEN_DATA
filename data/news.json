@@ -1,6 +1,6 @@
 {
   "title": "Isle of Man news - aggregated",
-  "generated_at": "2026-12-03T05:59:39.235302+00:00",
+  "generated_at": "2026-12-03T19:22:09.615946+00:00",
   "item_count": 150,
   "feeds": [
     {
@@ -31,10 +31,306 @@
   ],
   "items": [
     {
-      "title": "Manchester Airport Departures - Flightradar24",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUG5vc2gyN0E3UTIwOHN5dTN5bDFUUVQ2ck11RGZPdGdCaXpUT1BFNGlZWFpMSHJKdEE5TzQ5VWFLYVNRTmNTeGxDVjlfbVpQaTQ2U3NqX3pDMVVGejRNYlNfZ01lVWowRDFudktkU3Z0N1pJbzIwdnpzRkhXQzBTaHBCYjFnT1la?oc=5",
-      "published": "2026-12-02T23:27:18+00:00",
-      "summary": "Manchester Airport Departures Flightradar24",
+      "title": "EVF signals pre-Christmas drop in fuel prices",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/evf-signals-pre-christmas-drop-in-fuel-prices/",
+      "published": "2026-12-03T17:55:11+00:00",
+      "summary": "Prices down five pence per litre",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359767-1.jpeg"
+    },
+    {
+      "title": "Island pharmacist urges everyone to get the flu jab",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/island-pharmacist-urges-everyone-to-get-the-flu-jab/",
+      "published": "2026-12-03T17:31:41+00:00",
+      "summary": "It's after hospital admissions in England sky rocket",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359733-1.jpg"
+    },
+    {
+      "title": "PETA Calls for an End to Isle of Man Horse-Drawn Trams - PETA UK",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kamNuNTBoaTRpTzAtRnJseWFIN2Qxa25jQzRaMktUX21pc2tkVWhaWFNjNU5Ibmp0dzRhLTRBd1V2MnJ5YU5QbTBiVXNaOFE5MktIVHJDMUR0MHE1Q0ZSZzFwcDYzVEthZ0Qw?oc=5",
+      "published": "2026-12-03T17:20:59+00:00",
+      "summary": "PETA Calls for an End to Isle of Man Horse-Drawn Trams PETA UK",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "MHK wants review of FOI laws",
+      "link": "https://www.three.fm/news/isle-of-man-news/mhk-wants-review-of-foi-laws/",
+      "published": "2026-12-03T16:43:08+00:00",
+      "summary": "Will the government hold a review of how well departments are complying with Freedom of Information laws?",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6acce75a470b1a24b26.jpg"
+    },
+    {
+      "title": "Paralysed Isle of Man TT racer Maria Costello reveals moment she realised her toes were moving as she celebrated 53rd birthday in hospital bed. - Belfast News Letter",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNbmZvQmN5RG5lREdmcnZGcXk5c01UZUZWNFdld09KdVFOb3RLbjVDVmp5ZDZBZXFzazQ5ZGJmMVhWTHVxZkFaUGViZzl3eXN3TDNldWFHendDTXY0d0hMWE5HdTBOeVJwdFFfVFJCNHc5dVQzYnJ2Nk5XTXhfR2tZZkxnV0VHRnQ3Rm90X2hVblVGQWpOZHFCa3VDM2VGaVFxSVdsNW9TSDJnT0lINXBTOHdGOU5zejB1dWtRRFNTeG40Rm1QelJJb05JZEpUZGd4RWRYRDdyMzRsYmdwZy1HY1ZHZHI2dDJvMVlYeHN3WjBLb3ZjZjgtVnZzNEJKX1I5RS16OWdkSDVuUGdrR2NOZEZnOFRwWmFWeWc?oc=5",
+      "published": "2026-12-03T16:32:00+00:00",
+      "summary": "Paralysed Isle of Man TT racer Maria Costello reveals moment she realised her toes were moving as she celebrated 53rd birthday in hospital bed. Belfast News Letter",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Isle of Man Government announces shake-up of responsibilities across two departments - Isle of Man Today",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLU5XQWdtZFdLSVdJZlpmLU1JQnhxQkFfX1NCajQ0SmZTdDNUazJrR1dZcmRnSnd4djcyalpIS0l4MDFNZnpvemxiT1F6SWV6a3h0VzlrZWpEWXVVd09CaFNiUTdGUV95TTJ5cnFGcnBDMlYzaHVQbnpCUWV4YnNCZ21lVzdCUHBVVWVoT0hVdkktRzJWaWFEZWItQzF4clpyUmlTazZqZXZvWXJUOUZnUDlHRGRHWURPdHRUaHlwTlE?oc=5",
+      "published": "2026-12-03T16:30:38+00:00",
+      "summary": "Isle of Man Government announces shake-up of responsibilities across two departments Isle of Man Today",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Restaurant wants weatherproof roller blinds",
+      "link": "https://www.three.fm/news/isle-of-man-news/restaurant-wants-weatherproof-roller-blinds/",
+      "published": "2026-12-03T16:16:38+00:00",
+      "summary": "Diners choosing to eat al fresco at a Douglas restaurant could soon get more protection from the weather.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b1195de936c294b908.jpg"
+    },
+    {
+      "title": "Fire station planning for two year relocation",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/fire-station-planning-for-two-year-relocation/",
+      "published": "2026-12-03T16:07:23+00:00",
+      "summary": "The Malew station was destroyed in a fire in August",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359698-1.jpeg"
+    },
+    {
+      "title": "Douglas Bay Tramway insists horses 'deeply cared for' after animal rights criticism - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHRLbFpVVTJkb1c3NnNFdENvdFNpMGZsSU5CSGI1SUhRTzU0dm9nMFVCSTBxOHZaZkN6eEgwZ3M5bm15cW1UNW05NnNCV1kzZ19mbWIzWUxNTlM4Rl8yYkJQcXA1UTZvc1hHM2NuTE51VW45UWxhQzg4dDlrWTNfZU1lanphZUk4M3ktaklHY1RnbUtsQlE?oc=5",
+      "published": "2026-12-03T16:01:12+00:00",
+      "summary": "Douglas Bay Tramway insists horses 'deeply cared for' after animal rights criticism Yahoo",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Anniversary bus paint jobs didn't cost government",
+      "link": "https://www.three.fm/news/isle-of-man-news/anniversary-bus-paint-jobs-didnt-cost-government/",
+      "published": "2026-12-03T15:39:27+00:00",
+      "summary": "Bus Vannin says new liveries on two vehicles to celebrate its anniversary this year cost £400.",
+      "source": "Three FM",
+      "image": "https://mm.aiircdn.com/3/5e05af6d7ca5b.jpg"
+    },
+    {
+      "title": "Isle of Man smallholder says some hens are still alive after bird flu cull - Isle of Man Today",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEhfWW02OGpWaWRFMENMUGxkSFdybGZZcXdJTDZSMXJ3cVBWcm5kalRoNmxYc25uNGhKNUhUblZITTJkeUlYc0RucFBkVkNJallJOUwtRW5rTVpZbkZEbHhoSUxtN1hkb0xFYkVaTFgzTldWVzgxel91eXhSX3BvYmJNT0lVczhNdURRd3pGX0Yyb0wwRmN2OVJialFKZXExZmJZV3JqX1NmX21PMUwxU0J5Yw?oc=5",
+      "published": "2026-12-03T15:32:38+00:00",
+      "summary": "Isle of Man smallholder says some hens are still alive after bird flu cull Isle of Man Today",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Fire service issued with advice after fish deaths",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/fire-service-issued-with-advice-after-fish-deaths/",
+      "published": "2026-12-03T15:24:55+00:00",
+      "summary": "Over 1,000 fish died as a result of chemicals entering the Silverburn",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359623-1.jpeg"
+    },
+    {
+      "title": "Samantha Barks concert raises £38,000 for Hospice",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/samantha-barks-concert-raises-38000-for-hospice/",
+      "published": "2026-12-03T15:14:50+00:00",
+      "summary": "West-end star took to the stage at the Gaiety Theatre",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359688-1.jpg"
+    },
+    {
+      "title": "Fire engines plan unveiled for airport",
+      "link": "https://www.three.fm/news/isle-of-man-news/fire-engines-plan-unveiled-for-airport/",
+      "published": "2026-12-03T14:53:06+00:00",
+      "summary": "The government's applied for permission to house fire engines and equipment in a storage unit at Ronaldsway Airport.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b11824b923afdf771d.jpg"
+    },
+    {
+      "title": "Concert raises more than £38,000 for Hospice",
+      "link": "https://www.three.fm/news/isle-of-man-news/concert-raises-more-than-38000-for-hospice/",
+      "published": "2026-12-03T14:25:45+00:00",
+      "summary": "A much-loved Manx actress has raised tens of thousands of pounds for an Island charity!",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/68b2a30f54ec1.jpg"
+    },
+    {
+      "title": "Treasury minister announces members' responsibilities",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/treasury-minister-announces-members-responsibilities/",
+      "published": "2026-12-03T14:14:54+00:00",
+      "summary": "Political members to oversee immigration and borders, social security and investment management and currency",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359669-1.jpg"
+    },
+    {
+      "title": "Dog fouling in Ballaugh sparks plea from commissioners",
+      "link": "https://www.three.fm/news/isle-of-man-news/dog-fouling-in-ballaugh-sparks-plea-from-commissioners/",
+      "published": "2026-12-03T13:55:36+00:00",
+      "summary": "Ballaugh commissioners are appealing for dog owners to be responsible after a surge in fouling incidents.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/66eaa027e44bf.jpg"
+    },
+    {
+      "title": "Birchall joins forces with ZXMOTO for 2027 TT - Isle of Man Today",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaXVzXy03SmdERU01N3V1WUJRZmswZ3p2dW9tcTNjcUtZWEgwblo4alg4d1VLeW1jOGhIMTJEeUFfbHFWQ3BwdzB1TFB3MG9acGdJWERpaHJBMW1DYVhmS2dHNmctdkhvdU93U3hseFpuS3RYWmtWSHZYenZPZ3dFUUNGMTlmV0RLVkE?oc=5",
+      "published": "2026-12-03T13:14:34+00:00",
+      "summary": "Birchall joins forces with ZXMOTO for 2027 TT Isle of Man Today",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Welfare of Douglas tram horses \"regularly assessed\"",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/welfare-of-douglas-tram-horses-regularly-assessed/",
+      "published": "2026-12-03T12:51:09+00:00",
+      "summary": "Government responds to concerns raised by PETA",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359632-1.jpeg"
+    },
+    {
+      "title": "Missing ballots and voters turned away: Isle of Man election report calls for change - Isle of Man Today",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkQxcjRnbXNoWE9WS2ZMaGR0T2FYSFFnX1h3M3dWZlNucnN6V0p4Uy03aEJxQ3V0VDJ1V1hBTDY1ZUpuNktEZl9oOVplYXdmQlA4bEhLZmtuY1dmSDV3aGdIUFlfcXYxTkJ6WmdmWTgzRHlkOF9QNWNQNXBUanBlMGtMRlY3ZnRXVDE4RVVzTzhfY3p4ZnFsdjdudGVxWmFhNXZ6LWhGZkZ1VGpscEVGUWtIQm5hdkZmYmgxdVRWdw?oc=5",
+      "published": "2026-12-03T12:47:32+00:00",
+      "summary": "Missing ballots and voters turned away: Isle of Man election report calls for change Isle of Man Today",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Last postal dates for Xmas released",
+      "link": "https://www.three.fm/news/isle-of-man-news/last-postal-dates-for-xmas-released/",
+      "published": "2026-12-03T12:16:37+00:00",
+      "summary": "If you're sending Christmas cards to the UK, you have a fortnight from today to get them posted!",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b115d9ca0d4f1bc986.jpg"
+    },
+    {
+      "title": "Last postal dates for Xmas released - 3FM Isle of Man",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0Vac0E5RnJsMDVRREQ4NmJtcGNqY29vaU5nSkdCREg3Y08tT2wzTnB4WVB2T2o4QUVBV1RRUlltVzBwLUY1ak80TkwzTkNQQnpuZEIzLXRyMl9EelVuX0hWcUVlRC1PeHQ5SEctMHJWdGh4VTRaUUhOeU5wci1fUUhNMW5tZw?oc=5",
+      "published": "2026-12-03T12:16:00+00:00",
+      "summary": "Last postal dates for Xmas released 3FM Isle of Man",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Margaret Anderson Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHV4WkpuNHNSbnUzTHEwNF9UT2gxVXlHREpCQTl1aENXcWo1SWxlbDl2d0Q0YzVuV0tZOERKMFF6ZnZmZnhpN1lmYkM4LWJsa2Ewd1lna1hQVU9wbUxUdzYtMS1oZV9oX0RnZ1VsdVIwS0F5Um5vRk1kRmdOUFdsazJOMjdKVDhoaWx2ZFBaNkY3bGwwMlEw?oc=5",
+      "published": "2026-12-03T11:48:27+00:00",
+      "summary": "Margaret Anderson Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Manx brewer strikes gold at British Guild of Beer Writers Awards",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/manx-brewer-strikes-gold-at-british-guild-of-beer-writers-awards/",
+      "published": "2026-12-03T11:34:21+00:00",
+      "summary": "Kerroo's Elizabeth Townsend commended for her short form writing",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359584-1.jpg"
+    },
+    {
+      "title": "Gandeys Circus returns to Douglas in spring!",
+      "link": "https://www.three.fm/news/isle-of-man-news/gandeys-circus-returns-to-douglas-in-spring/",
+      "published": "2026-12-03T11:12:18+00:00",
+      "summary": "After a K-pop spectacular last year, the circus will be back in Douglas in spring - with a huge gaming show.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b114e424cc2bc78a54.jpg"
+    },
+    {
+      "title": "Ferry passengers warned about Liverpool's cashless parking meters",
+      "link": "https://www.three.fm/news/isle-of-man-news/ferry-passengers-warned-about-liverpools-cashless-parking-meters/",
+      "published": "2026-12-03T10:23:29+00:00",
+      "summary": "If you're taking your car to Liverpool soon, be prepared - as its on-street parking goes cashless.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b11431a897658f367f.jpg"
+    },
+    {
+      "title": "Isle of Man Government insists bird culls are carried out humanely after smallholder raises concerns - Isle of Man Today",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVUZBY2I1RUR0LVlnbFhRZktJd291dmN6Z3h1QURsSWROcFFUN214Zmk5QXZFYjA2SVRGOUVkMzJwbjRiSmFDNEY4TTR6clV0QkVQdkhnM09pbUhidU9HSWRCdm1MVkowQnB1eXQzeVg1b3pfZHV1NEpfOUNWLXR5Zi1rcmFOTTJFTTlmLWlROVRQYi1RWlhpX3JmRzkzUjdERTdOZVRrZEFvVTdVa2s2dVp5WHJRdC1TejdDNHRrdVNYNDBUUjlpNWhnY2hucms5WTd2aVhB?oc=5",
+      "published": "2026-12-03T10:02:43+00:00",
+      "summary": "Isle of Man Government insists bird culls are carried out humanely after smallholder raises concerns Isle of Man Today",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Polls open across the Island for local authority by-elections",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/polls-open-across-the-island-for-local-authority-by-elections/",
+      "published": "2026-12-03T07:53:07+00:00",
+      "summary": "Residents in Arbory, Laxey, Ramsey, Port St Mary and Peel will be casting their votes",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359378-1.jpeg"
+    },
+    {
+      "title": "Eat, drink and be merry but remember the workplace rules says MIRS",
+      "link": "https://www.three.fm/news/isle-of-man-news/eat-drink-and-be-merry-but-remember-the-workplace-rules-says-mirs/",
+      "published": "2026-12-03T07:40:58+00:00",
+      "summary": "New guidance is being offered to help Isle of Man businesses host safe and inclusive Christmas parties.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b111cf544ee22b580b.png"
+    },
+    {
+      "title": "Three politicians handed major responsibilities in Treasury reshuffle",
+      "link": "https://www.three.fm/news/isle-of-man-news/three-politicians-handed-major-responsibilities-in-treasury-reshuffle/",
+      "published": "2026-12-03T07:13:17+00:00",
+      "summary": "Treasury Minister Michael Crowe has handed three political members new responsibilities within the Department.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6acce75dc3e0772b9c8.jpg"
+    },
+    {
+      "title": "Tynwald to hear update on housing for young people",
+      "link": "https://www.three.fm/news/isle-of-man-news/tynwald-to-hear-update-on-housing-for-young-people/",
+      "published": "2026-12-03T06:54:34+00:00",
+      "summary": "Housing Minister Rob Callister will update Tynwald on the government's work to improve housing for young people this month.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b1112070bf0f8c1af5.png"
+    },
+    {
+      "title": "'Encouraging children to read must be a partnership' says education minister",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/encouraging-children-to-read-must-be-a-partnership-says-education-minister/",
+      "published": "2026-12-03T06:47:05+00:00",
+      "summary": "Will DESC consider UK's curriculum changes?",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358979-1.jpeg"
+    },
+    {
+      "title": "Children's Champion outlines her priorities in the role",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/childrens-champion-outlines-her-priorities-in-the-role/",
+      "published": "2026-12-03T06:43:59+00:00",
+      "summary": "Kirstie Morphet wants to review her role after a year",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359398-1.jpg"
+    },
+    {
+      "title": "Met Office warns of icy patches across the Island",
+      "link": "https://www.three.fm/news/isle-of-man-news/met-office-warns-of-icy-patches-across-the-island/",
+      "published": "2026-12-03T06:43:38+00:00",
+      "summary": "A yellow weather warning for ice remains in place across the Island this morning.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b110fe2cae713c1aa7.png"
+    },
+    {
+      "title": "Island woman out to prove age in weightlifting is just a number",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/island-woman-out-to-prove-age-in-weightlifting-is-just-a-number/",
+      "published": "2026-12-03T06:42:09+00:00",
+      "summary": "Helen Cochrane will compete at British championships next March",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359370-1.jpeg"
+    },
+    {
+      "title": "Business' charity tree scheme to help four-legged friends this Christmas",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/business-charity-tree-scheme-to-help-four-legged-friends-this-christmas/",
+      "published": "2026-12-03T06:40:00+00:00",
+      "summary": "'Every little helps, especially this time of year'",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359343-1.jpeg"
+    },
+    {
+      "title": "By-elections taking place today",
+      "link": "https://www.three.fm/news/isle-of-man-news/by-elections-taking-place-today/",
+      "published": "2026-12-03T06:31:56+00:00",
+      "summary": "Five of the Island's local authorities will be holding by-elections today.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/5f1290a459ffe.jpg"
+    },
+    {
+      "title": "Manx star Samantha Barks says Isle of Man 'will always be her home' | ITV News - ITVX",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXRlS2c1Q3hwc0R4b25fZmJUSXpsZ3E1UU5uYWhlSW1aTnJuLU51M0ZURmd2QS13M0tWS2ljdXRXcHVHS0lXN0l6WVZESWdYQ3JYeHNzQ1dpTEtSakhaNzAwRXo4M2tQVlY5TDY4ZS1oRXk3d3Mta2IyeHNETjJ1bW14Q0Rsd0FfVVJ3bDNlNGczdzZwWlJJcWpvSkFXWWpWb0FBWnlSQnI1dXR6clE?oc=5",
+      "published": "2026-12-02T23:41:13+00:00",
+      "summary": "Manx star Samantha Barks says Isle of Man 'will always be her home' | ITV News ITVX",
       "source": "Google News",
       "image": ""
     },
@@ -111,14 +407,6 @@
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358949-1.jpg"
     },
     {
-      "title": "Isle of Man records first colder-than-average month since January as rainfall soars - Isle of Man Today",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNFJBVnNmRk1hQ1A4U19yUnFLaUpJVTZpNDlKaHpWRGZmSkFKS0hnZEJuNmNqZERlU2RRSVBIeEhxR2Q2R2I3NTlPMzROcWtsZnlucnREZk9nQkNEZ0FSbDBXSnBUUVVIWU1uM0txVkRpQjJleEd0WktYVko1VkE0NHJKNi1jaTdUVTZDZ2VpQWNvOHN1OVFaZ19rTGo0SDVHZHdyU2NGNEtELVRoSkxJWjBGSmpCMjVmMkhNV2M1NA?oc=5",
-      "published": "2026-12-02T15:39:31+00:00",
-      "summary": "Isle of Man records first colder-than-average month since January as rainfall soars Isle of Man Today",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Call to replace horse trams with 'electric' alternatives",
       "link": "https://www.manxradio.com/news/isle-of-man-news/call-to-replace-horse-trams-with-electric-alternatives/",
       "published": "2026-12-02T15:38:11+00:00",
@@ -167,14 +455,6 @@
       "image": "https://mmo.aiircdn.com/5/6acce756c922479bdc8.jpg"
     },
     {
-      "title": "Future of Manx election process under scrutiny - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkt0Vi02R2dFSGhpREdEWnZGZkpzRkdYYUJSMUtIbGZ4cFdVSHNyY3MzeHByQ1FYb1NkbEdaNXJBejhfU21DVzVHWWFWdWZpSHBpR1JQTDN6VHg2dTlUQVBEQXpNTk9GUnVxSzBKNUdVbGFNN01wUjdQZ1RtMEdqZnJGN1pVYkJMNWx4OUNzTUtEbjhPWHc?oc=5",
-      "published": "2026-12-02T14:37:23+00:00",
-      "summary": "Future of Manx election process under scrutiny Yahoo",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Arbory and Rushen Commissioners aware of polling card issue",
       "link": "https://www.manxradio.com/news/isle-of-man-news/arbory-and-rushen-commissioners-aware-of-polling-card-issue/",
       "published": "2026-12-02T14:34:46+00:00",
@@ -215,28 +495,12 @@
       "image": "https://mmo.aiircdn.com/5/6b101f0d50d262bd8b2.jpg"
     },
     {
-      "title": "SMT Racing return to Isle of Man TT sidecar class with Founds and Walmsley - Isle of Man Today",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3lhM2NuTmtDQzdOaGRpeDhkN2xwV2RqUklERUw2bU5YbnZTT0Ftdlh6OG1RaUgwcWtkaTF1V2FPdU4xTzI3eEZ5ckpHcFpmeGRUa0oxX1dHTThqaW8tT1NzSlRGX1YxdTdEWEV6OWVtRnJpYkVlMDJnM2dXNGNfRHlnMkNpSktZbEtkay1DV1ZQQXZ2cDV2OVpkY1FJVUxMeGhsUmxaMEdabmNXTl9adQ?oc=5",
-      "published": "2026-12-02T13:13:23+00:00",
-      "summary": "SMT Racing return to Isle of Man TT sidecar class with Founds and Walmsley Isle of Man Today",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Temporary traffic lights on Governor's Road for gas work",
       "link": "https://www.three.fm/news/isle-of-man-news/temporary-traffic-lights-on-governors-road-for-gas-work/",
       "published": "2026-12-02T13:05:00+00:00",
       "summary": "Motorists on a busy commuter route are facing more than a week of delays.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/6b10176b398a2d2c4f5.png"
-    },
-    {
-      "title": "Isle of Man TT star reveals number ahead of tackling new-look Dakar Rally - Isle of Man Today",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmFUQ2tGLWxzM3NvSU01WHpGdVJ6WXlqdE5nMHBENUFVeTNUWjJUNE1FOF9YalBMRlRxajhteXNPQzJZdVZBOTdMNGxCZVJwY0pGbHIzdHlBeEtldlozc1Vhc0paSVUxdUFBclBLWFFVblRTdHZTWmZNYVdRU3RWQ0gyb3dwbzRrSEhjcWFodU85eFliYU5QclEtMmdYWjYwdjJuTkE4SmQ2c2IxZnUxWWZ2RDdHY0dJVWVOMXktcWVPR1k?oc=5",
-      "published": "2026-12-02T12:43:11+00:00",
-      "summary": "Isle of Man TT star reveals number ahead of tackling new-look Dakar Rally Isle of Man Today",
-      "source": "Google News",
-      "image": ""
     },
     {
       "title": "Turtle died after eating plastic waste, say experts",
@@ -251,14 +515,6 @@
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcGhwRXFIWGRXeWRaWE50MXhTX2w5ZUdIaldOVHRSaG5xYlFrWG5sQ2d2eTg5bUNfeVNBQ2hUQS1qQTMxY2s0WGk5djZwaEhqSDVkR2pIZFd6ZFFZd0lBM0dTbzM5cUJjOXBQNkZpZDJoS3RRY2RoM3RMWjBOMUF2dXk4aldOaTk0ZUFFUjdlZU45V3dndDRaZHo5OWY1UnhsblZ4RHdiX292Sm5kVGI2R04xOXVFT1Iwa0xpa19CczlBMGVkaGpvb2piM1dsN2tKSHU0LVVlaENVeTk4UVMtM1ZnZEx3SkFtZzFraVdn?oc=5",
       "published": "2026-12-02T12:36:39+00:00",
       "summary": "Channel Islands and Isle of Man update Citywealth",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "How the Great Wealth Transfer is Changing Trust - Citywealth",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQnhoQXZyYzNwYWdzTGpEaVZ3VU5Yc3Z3cW9OMjVXNUZ6WTBOMUh0MXdpdnhfZXB6X2tBQUJBNUMwdWZ4eHdvNGZUcWxjaWpWbTlyRGpSUTlVS1h6YnVqWWZadmgyQ1NmWXk3RUpXbGF3Qk9zWUJQNXF2SUtjN3NvQ1ZyLWhvemozeFdZdHlBUmtBeFRCOGtuVTRwa2ZNaFNVQnlvdi14YzgyRmRuSE9fMlRWLWRDT2h0eUVlUFhGcUZYSzhUNmZ4Y2FjelhyZw?oc=5",
-      "published": "2026-12-02T12:36:38+00:00",
-      "summary": "How the Great Wealth Transfer is Changing Trust Citywealth",
       "source": "Google News",
       "image": ""
     },
@@ -367,14 +623,6 @@
       "image": "https://mmo.aiircdn.com/5/6b0fca72c920c739a59.jpg"
     },
     {
-      "title": "FC Isle of Man suffer 4-0 defeat to Chadderton - Manx Radio",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzhBVzdwenBZTHpNVGExZGpjZEFxaUltSmtoQWQ3MVVramlHZUliejZXcEtGSkcxRUhIUmpkbWc0cU9zdnpKd05JR1c1TDdMLWdpQ0RYZEE3YUpQWHR5RjRjaHhQM2dnTFZLR0MzS2pHZERBLVFITk0xOE1FYVpNS0FzUjJKaXl2V2EtdHc0ZUZLM2NxeXdacFlCeWY?oc=5",
-      "published": "2026-12-02T07:34:00+00:00",
-      "summary": "FC Isle of Man suffer 4-0 defeat to Chadderton Manx Radio",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Met Office says November was cooler and wetter than expected",
       "link": "https://www.three.fm/news/isle-of-man-news/met-office-says-november-was-cooler-and-wetter-than-expected/",
       "published": "2026-12-02T07:07:00+00:00",
@@ -437,6 +685,22 @@
       "summary": "Contractors have thanked the public for their patience after a road in Laxey reopened.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/6b0fbbc077ba5e71ec4.jpg"
+    },
+    {
+      "title": "No full repairs to sinkhole until next spring - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45Uk5yelo0cThJcG91MGpMUnViSjdzUlBTbGROSHdrZGJWcWppdElqMVlidnF6RkJsNmFkVGFwclQ2aXdodkN6TWN0Sm9BRi05VzUzeFlCUTlpVUU?oc=5",
+      "published": "2026-12-02T06:09:16+00:00",
+      "summary": "No full repairs to sinkhole until next spring BBC",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "ZXMoto targets Isle of Man TT, British Supersport in 2027 - Paul Tan's Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcFFPX0t2R0c2aHZtQUVEckRMUmh0NlVKalh6b242R1ctcElYVWhpUWhNWFpMZUkyTDNZYi1na3E0S21ieTBzbThjNmFwNjl1bzdKeWEzMkVmazBKMEhCRFhtd0tpZk1TUHJEQ1pCeDFSMVN2VW9YUndjSXk5SXE4N19HUVV2R1BpY3lRbnp6aVctUQ?oc=5",
+      "published": "2026-12-02T03:14:57+00:00",
+      "summary": "ZXMoto targets Isle of Man TT, British Supersport in 2027 Paul Tan's Automotive News",
+      "source": "Google News",
+      "image": ""
     },
     {
       "title": "Isle of Man Extends Mooir Vannin Wind Farm Review Period to 90 Working Days - energynews.pro",
@@ -527,6 +791,14 @@
       "image": "https://mm.aiircdn.com/3/329621.jpg"
     },
     {
+      "title": "Sure’s 5G rollout on Guernsey, Jersey and the Isle of Man boosted by new fibre links - ISPreview UK",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRWYyTTV1VlN3cXBzZ3lCMm1RV3dSUlIzOFZmVTRscGQ0LXMzRTItVWtLR0wzT3R1dzl1STZMNXhQSjFMb0RNWFZ6UDRnUnJBa1M2WW43bzhmZHF3Z0Y3UE93cjFWSk9ZYTZibDZ4dlFYeXRZQlJ5R2psb05TcjhvenBnNHAzUVJ3c0NXTGhYSzJDOWZaM21QamlXSTYwSVVMQV9aeEFEZHdUODFpeVV6TXJsaldrbkJPTUtEU1h0LUMzMzFDbjd1SWdyczdIdw?oc=5",
+      "published": "2026-12-01T15:05:00+00:00",
+      "summary": "Sure’s 5G rollout on Guernsey, Jersey and the Isle of Man boosted by new fibre links ISPreview UK",
+      "source": "Google News",
+      "image": ""
+    },
+    {
       "title": "Average house on Island costs at least eight times typical annual earnings",
       "link": "https://www.manxradio.com/news/isle-of-man-news/average-house-on-island-costs-at-least-eight-times-typical-annual-earnings/",
       "published": "2026-12-01T14:50:17+00:00",
@@ -583,6 +855,14 @@
       "image": ""
     },
     {
+      "title": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd - STT Info",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS3FwUmI4ZnRFSlhNbFNka1U5MF9pZE5COEFzMEpHempkMFR2NUltR1dMay0xMkVBZ1BORE5QX2p3Q1lZTVQtRUZhaDZtT0t3bkJqZE5TaGJJQmJTdHMzXzEtd0JZeS1JSGtxdHJJd1F5ZFNXVUZKa250R3RGV2x2MmdXUU9Ic1hCalIzQUZBSmhqZkZybUY1SzZJQTMxOU15M1BQbFJ6WHNLRU12TWgybFVPemxaMlJTb1VrRFQ2SUF1VzF3MXRwbmRETkhEMWR0cGQ3MlptVUNqQU1aYW9CcC1iTG1CU1hjQmhYaEJwdjVEeFZGNXZQa2p2TWdoS1dHOWVTUkVTRm0?oc=5",
+      "published": "2026-12-01T13:00:00+00:00",
+      "summary": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd STT Info",
+      "source": "Google News",
+      "image": ""
+    },
+    {
       "title": "Car sales business announces it's to shut",
       "link": "https://www.three.fm/news/isle-of-man-news/car-sales-business-to-shut/",
       "published": "2026-12-01T12:58:13+00:00",
@@ -623,14 +903,6 @@
       "image": "https://mmo.aiircdn.com/5/6b0eb8474dbca81f3cb.jfif"
     },
     {
-      "title": "Political decision on offshore wind farm delayed - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKdmhURHMxZUFsU2kyVFJZcl9MWk9KckRHZ1JDVGd0aHEzNjZ1RDlSQU96WGFEeUt6NTJ5V0xMeHZtOUVLR3FQcVFmTHJxLVpzLUxqdEpCT25DY3c?oc=5",
-      "published": "2026-12-01T11:54:29+00:00",
-      "summary": "Political decision on offshore wind farm delayed BBC",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Last chance until February to get rid of bush clippings",
       "link": "https://www.three.fm/news/isle-of-man-news/last-chance-until-february-to-get-rid-of-bush-clippings/",
       "published": "2026-12-01T11:48:33+00:00",
@@ -655,10 +927,10 @@
       "image": "https://mmo.aiircdn.com/5/6b0ea8f4165c36881ae.jpg"
     },
     {
-      "title": "John Barton appointed new clerk in TT organisational shake-up - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WktUNHVTYm9famU2YTNlVDBiX0xZU0lhbDRpcHZYbzlZS1BKN2dNczU3QzhXVnVLUDlSSWJPLVRhOE9ENzVPYWc0WHhCVlY1QUlGY1ZoSC1GeDQ?oc=5",
-      "published": "2026-12-01T10:37:27+00:00",
-      "summary": "John Barton appointed new clerk in TT organisational shake-up BBC",
+      "title": "Entries open for 2027 Isle of Man TT Races - Manx Radio",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ3VZaUpnMlpsYnl0cUlMeU0tU091alhiUlc3NFBmcWx4TDZaXzlvS1BkSThmcHJLQ0NnZmpPWFNrNGEwR0xvNjJjUjRyRWFTWGszX2V6NzlPT0ZTM0k0OHptYllTWk8yQ1NkRldFRGgzMGJnYldsbnFqS3FDWHpnM3Uwd050Mlh4X2R1aVkzZjlib0I5VHpR?oc=5",
+      "published": "2026-12-01T10:30:00+00:00",
+      "summary": "Entries open for 2027 Isle of Man TT Races Manx Radio",
       "source": "Google News",
       "image": ""
     },
@@ -667,6 +939,14 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMC1XMHQzeWNFRk5ienRET1Nvd01nX25YeXBoWW9MR0RUeFhoaUFLUnFzZFRXbzF6Z0M4WDNpZWRNenBOU01Wa0ZGUno5bzBpa09ycWJpaG1oQUpuT0hlbmNXUmZRcG5KWTVfaWlWYjNuNG9xTGFoa2t3SUhxeUJobXc0U05xR0hHb0JKYWRjOEh5RTNKQjJ0V2NaUEppWENrNERja2E2NTB1YV81T3M0LU9Bc2x1X01CQkJV?oc=5",
       "published": "2026-12-01T10:26:27+00:00",
       "summary": "Isle of Man extends review period for Mooir Vannin Offshore wind farm decision TGS 4C Offshore",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Isle of Man launches global competition to improve patient care - Care Home Professional",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxekFUeENYR1kyYzY5VkZGQzczdmMydjk4X1Jya2xLZURsdjZfNjR1dmN6ZFUxTzFGeHdIekZyNWVWeVVzS0szeXVqVkozTnB1bmdsSmFlMzF6WmdwZFdKLTN2Qi1lbkM3VnZ0ZmItdFFQa3g2V3Jv?oc=5",
+      "published": "2026-12-01T09:26:08+00:00",
+      "summary": "Isle of Man launches global competition to improve patient care Care Home Professional",
       "source": "Google News",
       "image": ""
     },
@@ -803,14 +1083,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sZFU5ZGRVUDIweDdFSEN2MzR4SUlfeGZrcXdHNUVZRUFXdWg1b0NMX2c0RUU3MkQyTUdqdzVoSTBKVnVJcGlWTURPQzFjRnRNS2FaLWwxOWNjdXM?oc=5",
       "published": "2026-12-01T06:13:58+00:00",
       "summary": "Festive events bonanza set to brighten island's streets BBC",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "Bird Flu Confirmed at Two More Driffield Farms and Two Isle of Man Premises in One Weekend - Nature World News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUdiT09OVHA0cDM1SWNlaGUxSk9KWDZmdklUSGNjN19HTk1OMXIzSTlGVWZCZVVpUFR0aDJGdVNVTDNkd0pQUkNNbnFSQktTOWVCMnVUQUlTRmJKREtuRk9sYmhXQVFLWjNBTnRKVm5UT0JlZWcteE40M09fek9hRi1PQ3VhalI4UXk4SWRUdDdSZnhLUVpfdHlqQWM3eExtdHN4ejB1YUUyZXl5dGFPYTJJeVQ4SFJNMjFuaV82ZjNkU1V5Ym14YVVmc0VzY3d2MlhR?oc=5",
-      "published": "2026-11-30T17:43:52+00:00",
-      "summary": "Bird Flu Confirmed at Two More Driffield Farms and Two Isle of Man Premises in One Weekend Nature World News",
       "source": "Google News",
       "image": ""
     },
@@ -957,278 +1229,6 @@
       "summary": "NEW LEADERSHIP STRUCTURE FOR TT RACE ORGANISER TT Races",
       "source": "Google News",
       "image": ""
-    },
-    {
-      "title": "Do you support more school breakfast clubs?",
-      "link": "https://www.three.fm/news/isle-of-man-news/do-you-support-more-school-breakfast-clubs/",
-      "published": "2026-11-30T11:54:00+00:00",
-      "summary": "Would your youngsters and family benefit from a school breakfast club?",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0d6398b12db00470f.jpg"
-    },
-    {
-      "title": "Government to look at feasibility of breakfast clubs",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/government-to-look-at-feasibility-of-breakfast-clubs/",
-      "published": "2026-11-30T11:53:44+00:00",
-      "summary": "DESC launches public consultation",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358684-1.jpeg"
-    },
-    {
-      "title": "Government launches new energy efficiency scheme",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/government-launches-new-energy-efficiency-scheme/",
-      "published": "2026-11-30T11:53:07+00:00",
-      "summary": "Homeowners and private renters could claim up to £7,000 for home improvements",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358644-1.png"
-    },
-    {
-      "title": "Bay Room Café reopens at Manx Museum",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/bay-room-cafe-reopens-at-manx-museum/",
-      "published": "2026-11-30T11:49:48+00:00",
-      "summary": "Newly-refurbished site has been closed since 2023",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358050-1.jpg"
-    },
-    {
-      "title": "Two more bird flu cases confirmed on Isle of Man - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTTJNYzY5djZHeFljOGZIN2ZEU3hxN2g4VWttOHVBZERjS2E2RzR0TGpzMjB5ZlBVdExCSmZoRUdfd09OWV9CSFNRV0kydWU1SmwxSFNjel9QMXVSZGswNkpDNDFJckJlVVMzVWl5OHJ1Um5VaEM1dHFlY2twN29KZWliT2twMkE?oc=5",
-      "published": "2026-11-30T11:39:06+00:00",
-      "summary": "Two more bird flu cases confirmed on Isle of Man Yahoo",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "Fundraiser hopes to help farmers facing avian flu culls",
-      "link": "https://www.three.fm/news/isle-of-man-news/fundraiser-hopes-to-help-farmers-facing-avian-flu-culls/",
-      "published": "2026-11-30T11:29:15+00:00",
-      "summary": "An online fundraiser's been launched to help those dealing with the aftermath of avian flu.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/61e28a2cbd740.jpg"
-    },
-    {
-      "title": "Avian Influenza: \"We're questioning why we're having to cull what is currently a healthy flock\"",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/avian-influenza-were-questioning-why-were-having-to-cull-what-is-currently-a-healthy-flock/",
-      "published": "2026-11-30T11:26:50+00:00",
-      "summary": "Farm shop owner speaks out as DEFA steps in to control spread of disease in Jurby",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358662-1.png"
-    },
-    {
-      "title": "More than 40% vehicles stopped by police had defects",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/more-than-40-vehicles-stopped-by-police-had-defects/",
-      "published": "2026-11-30T11:05:35+00:00",
-      "summary": "IOM Constabulary has been carrying out its annual winter road safety campaign",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358658-1.png"
-    },
-    {
-      "title": "Smallholding gives birds last meal and cuddles before cull",
-      "link": "https://www.three.fm/news/isle-of-man-news/smallholding-gives-birds-last-meal-and-cuddles-before-cull/",
-      "published": "2026-11-30T11:01:48+00:00",
-      "summary": "A smallholding in the north of the Island says it's in shock after being told its birds will be culled.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0d5730aad05c92eff.jpg"
-    },
-    {
-      "title": "Yellow warning for today about coastal overtopping",
-      "link": "https://www.three.fm/news/isle-of-man-news/yellow-warning-for-today-about-coastal-overtopping/",
-      "published": "2026-11-30T10:47:56+00:00",
-      "summary": "Forecasters have issued a yellow weather warning for this afternoon.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/69832fdaf3b22.jpeg"
-    },
-    {
-      "title": "MHK: 'Listening to concerns of protesters is part of representing the public'",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/mhk-listening-to-concerns-of-protesters-is-part-of-representing-the-public/",
-      "published": "2026-11-30T09:27:17+00:00",
-      "summary": "Glenfaba and Peel member issues statement after questions about attendance at anti-immigration protest",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358635-1.jpg"
-    },
-    {
-      "title": "Fire crews tackle blaze at block of flats on Douglas promenade",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/fire-crews-tackle-blaze-at-block-of-flats-on-douglas-promenade/",
-      "published": "2026-11-30T09:25:47+00:00",
-      "summary": "Fire service says incident is a timely reminder about importance of working smoke alarms",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358637-1.jfif"
-    },
-    {
-      "title": "Thomas the Cat turns Santa Paws for charities",
-      "link": "https://www.three.fm/news/isle-of-man-news/thomas-the-cat-turns-santa-paws-for-charities/",
-      "published": "2026-11-30T09:15:57+00:00",
-      "summary": "Ramsey's best-loved cat will be raising funds for two charities this Christmas with the purr-fect gift.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/66a0dc814e754.jpg"
-    },
-    {
-      "title": "Animal charity 'devastated' as it faces bird cull over flu",
-      "link": "https://www.three.fm/news/isle-of-man-news/animal-charity-devastated-as-it-faces-bird-cull-over-flu/",
-      "published": "2026-11-30T08:46:28+00:00",
-      "summary": "An animal charity in Santon will remain closed to the public for the foreseeable future after avian flu was found in its birds.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0d37c843ae63ed896.jpg"
-    },
-    {
-      "title": "MHK to quiz minister over Japanese knotweed",
-      "link": "https://www.three.fm/news/isle-of-man-news/mhk-to-quiz-minister-over-japanese-knotweed/",
-      "published": "2026-11-30T08:16:09+00:00",
-      "summary": "An invasive plant species is the subject of a question for written reply to the Island's Environment, Food and Agriculture minister.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6acce756d8e61b65ba3.jpg"
-    },
-    {
-      "title": "Ministers meet opposite numbers in UK and beyond",
-      "link": "https://www.three.fm/news/isle-of-man-news/ministers-meet-opposite-numbers-in-uk-and-beyond/",
-      "published": "2026-11-30T07:55:37+00:00",
-      "summary": "Two senior Island ministers have spent two days talking to counterparts in the UK at a special gathering in Westminster.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0d2bc903967ea8a59.jpg"
-    },
-    {
-      "title": "Ørsted objects as Isle of Man publishes offshore wind lease deal - EnergyWatch",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lQ3VaaHhfQzI0Y2lUNlo3SjJ4dW42Ty1sb2NGY0l6VGRjU2ZJQWp1cmV6X2J4QThwSElUa2YyUmFKUDQ3T3NtckJBNWpzcTduSkNpTnRUR3hsQWdqVWhPbXRZNkUtbERFWHhj?oc=5",
-      "published": "2026-11-30T07:49:53+00:00",
-      "summary": "Ørsted objects as Isle of Man publishes offshore wind lease deal EnergyWatch",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "Stay away from sick birds after avian flu outbreaks",
-      "link": "https://www.three.fm/news/isle-of-man-news/stay-away-from-sick-birds-after-avian-flu-outbreaks/",
-      "published": "2026-11-30T07:31:38+00:00",
-      "summary": "You're being warned not to go near any sick or dead birds after more cases of avian flu were found on the Island.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/61eab68a0d76e.jpg"
-    },
-    {
-      "title": "Cav meets the Pope at the Vatican",
-      "link": "https://www.three.fm/news/isle-of-man-news/cav-meets-the-pope-at-the-vatican/",
-      "published": "2026-11-30T07:06:41+00:00",
-      "summary": "Manx Missile Mark Cavendish was in the Vatican last week for an audience with the Pope.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0d2059bc0c6e85503.jpg"
-    },
-    {
-      "title": "Avian flu confirmed at two commercial premises",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/avian-flu-confirmed-at-two-commercial-premises/",
-      "published": "2026-11-30T06:50:56+00:00",
-      "summary": "DEFA introduces protection zones around both sites",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358610-1.png"
-    },
-    {
-      "title": "Could the Island be a leader in education reform through AI?",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/could-the-island-be-a-leader-in-education-reform-through-ai/",
-      "published": "2026-11-30T06:50:18+00:00",
-      "summary": "\"We need to do something different to get people here\"",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/357980-1.JPG"
-    },
-    {
-      "title": "Independent advocacy scheme will 'fill a void in provision', says DHSC",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/independent-advocacy-scheme-will-fill-a-void-in-provision-says-dhsc/",
-      "published": "2026-11-30T06:49:00+00:00",
-      "summary": "Insists it not being introduced to reduce complaints",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358018-1.jpeg"
-    },
-    {
-      "title": "Port St Mary: Candidate wants to see more financial transparency",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/port-st-mary-candidate-wants-to-see-more-financial-transparency/",
-      "published": "2026-11-30T06:47:38+00:00",
-      "summary": "Ann Murray hoping win one of two seats in by-election",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358001-1.jpg"
-    },
-    {
-      "title": "Horse riders urged to make themselves visible on roads",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/horse-riders-urged-to-make-themselves-visible-on-roads/",
-      "published": "2026-11-30T06:45:46+00:00",
-      "summary": "British Horse Society issues winter guidance",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/357717-1.jpg"
-    },
-    {
-      "title": "Software updates may affect EV chargers this week",
-      "link": "https://www.three.fm/news/isle-of-man-news/software-updates-may-affect-ev-chargers-this-week/",
-      "published": "2026-11-30T06:33:18+00:00",
-      "summary": "Electric vehicle drivers may see some problems with public chargers from tomorrow.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6afda24a9cf7049f468.jpg"
-    },
-    {
-      "title": "Support ParaDarts more, urges world champion from Isle of Man - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54SjhoM1NqclRVekJqcnpzQmMzaG9lQmxUd0pRTThPNXNPRnVDTGJvMDhxVVdyZGhjWE1JRjl4LTJLS09OQzgzeEU2TWZCc1ZZMTVJdm1LejZXc0E?oc=5",
-      "published": "2026-11-30T06:25:45+00:00",
-      "summary": "Support ParaDarts more, urges world champion from Isle of Man BBC",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "MNH wants new metal railings outside Castle Rushen",
-      "link": "https://www.three.fm/news/isle-of-man-news/mnh-wants-new-metal-railings-outside-castle-rushen/",
-      "published": "2026-11-29T19:57:20+00:00",
-      "summary": "Manx National Heritage has applied to give railings outside Castle Rushen some TLC.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0a91f458ec350f920.jpg"
-    },
-    {
-      "title": "Ramsey candidates to appear at hustings meeting",
-      "link": "https://www.three.fm/news/isle-of-man-news/ramsey-candidates-to-appear-at-hustings-meeting/",
-      "published": "2026-11-29T18:00:10+00:00",
-      "summary": "A hustings meeting will take place tomorrow, ahead of the Ramsey Commissioners by-elections.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/649d2b3730b9f.jpg"
-    },
-    {
-      "title": "Get in the Christmas mood with Manx Youth Orchestra",
-      "link": "https://www.three.fm/news/isle-of-man-news/get-in-the-christmas-mood-with-manx-youth-orchestra/",
-      "published": "2026-11-29T15:17:27+00:00",
-      "summary": "The Manx Youth Orchestra is getting ready to perform its annual Christmas concert in Douglas next month.",
-      "source": "Three FM",
-      "image": "https://mm.aiircdn.com/3/274937.jpg"
-    },
-    {
-      "title": "Developer readvertises plans for 42 Ramsey homes after changes",
-      "link": "https://www.three.fm/news/isle-of-man-news/developer-readvertises-plans-for-42-ramsey-homes-after-changes/",
-      "published": "2026-11-29T13:12:53+00:00",
-      "summary": "A developer will re-advertise plans for a housing estate in Ramsey after making changes to its proposals.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0a8e692e379194440.jpg"
-    },
-    {
-      "title": "Island's community groups get £36K cash injection",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/islands-community-groups-get-36k-cash-injection/",
-      "published": "2026-11-29T12:18:49+00:00",
-      "summary": "18 organisations benefit from Co-op customers",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/357007-1.jpg"
-    },
-    {
-      "title": "Ramsey Commissioners holding hustings ahead of by-election",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/ramsey-commissioners-holding-hustings-ahead-of-by-election/",
-      "published": "2026-11-29T12:14:19+00:00",
-      "summary": "Opportunity for residents to meet candidates",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/357908-1.jpeg"
-    },
-    {
-      "title": "'Pharmacy First' service to be introduced ... eventually",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/pharmacy-first-service-to-be-introduced-eventually/",
-      "published": "2026-11-29T12:10:22+00:00",
-      "summary": "Minister says 'technical issues' to be ironed out before scheme launches on-Island",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/356976-1.jpeg"
-    },
-    {
-      "title": "Treasury won't reveal its bank balances",
-      "link": "https://www.three.fm/news/isle-of-man-news/treasury-wont-reveal-its-bank-balances/",
-      "published": "2026-11-29T10:30:00+00:00",
-      "summary": "The Treasury says it keeps accounts with five banks - but won't reveal how much it has with each.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0a8d73672051da843.jpg"
     }
   ]
 }
