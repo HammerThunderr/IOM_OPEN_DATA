@@ -1,6 +1,6 @@
 {
   "title": "Isle of Man news - aggregated",
-  "generated_at": "2026-12-03T19:22:09.615946+00:00",
+  "generated_at": "2026-12-04T06:40:28.598871+00:00",
   "item_count": 150,
   "feeds": [
     {
@@ -30,6 +30,94 @@
     }
   ],
   "items": [
+    {
+      "title": "MHK to quiz Chief Minister on how offshore wind farm applications",
+      "link": "https://www.three.fm/news/isle-of-man-news/mhk-to-quiz-chief-minister-on-how-offshore-wind-farm-applications/",
+      "published": "2026-12-04T06:34:09+00:00",
+      "summary": "Has the government decided how it'll decide an application build wind turbines off the Island's northeast coast?",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6acce75c50c7cc312b5.jpg"
+    },
+    {
+      "title": "Eight commissioners elected to Island's local authorities",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/eight-commissioners-elected-to-islands-local-authorities/",
+      "published": "2026-12-04T06:30:00+00:00",
+      "summary": "No 2026 House of Keys candidates gain a seat",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359645-1.jpg"
+    },
+    {
+      "title": "Changes to Isle of Man election counts recommended - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jQVcxa3lwNnQ3ZnRSUlUyTWhyWnF4cFFGTnYtZENzU3c2aE1KYWY4ZHRTQlBwQXd5WFRjRm1KNFlybERXOHktN2VoczJjUWlIV1IzTmRVaEZIWGUyOUE?oc=5",
+      "published": "2026-12-04T06:10:29+00:00",
+      "summary": "Changes to Isle of Man election counts recommended BBC",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Meet the 60 inspirational older Isle of Man residents in new book - Isle of Man Today",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTi1QdmtNQWJjTTFsQ2lhZEwwNmhpNnBhLWJyMkhPdWtzM3JQU1BwYU9qcjV6YkZwRVEzaUFwUWd6cFdNN1VZRDRDTUlyZ0pqc0doLUJNb2JNLW5SSVgzVWF2Q1J0WTA5cU1LSGZJcTdISmJ3aWFqemd3b00xSDBHSHhoUDVKRC0wVldnUmFJdkI2ZW9MVkwtQVduaXBiT1UyLWpFU3Rnbkg0THRqR2IyOFpkbEVsN24zTFE?oc=5",
+      "published": "2026-12-04T05:01:13+00:00",
+      "summary": "Meet the 60 inspirational older Isle of Man residents in new book Isle of Man Today",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Adtran, Sure Expand 5G Transport Infrastructure Across Guernsey, Jersey and the Isle of Man - The Fast Mode",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb3dPTmlqdVRsMVI1NVJfYlNSTThSMTZQSWZCaHBWV1VISE51VjBFa1VqdzF2alhvY0g2VEgwcmRYcU5HRWR1M0lRZkZXMERrVC1vX1l1VHBrRXpGbFAwNUR4dUVBQW94dkF4aUtuYjdEbEZsS0t3WU1NajR6ZE45WUxfV1JQd0pwamZnQW9zZXdVU0QtNnlJWklaOUhBc3dzTzVlYXVDTVpYVkVvN3o4VWM3TmRSV0lFcm5VM0ZrUzF3eTRFNUh5Q3RWQWZvcFNESGhnajYtNWd1X2dn?oc=5",
+      "published": "2026-12-03T23:41:21+00:00",
+      "summary": "Adtran, Sure Expand 5G Transport Infrastructure Across Guernsey, Jersey and the Isle of Man The Fast Mode",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Two new commissioners confirmed in Port St Mary",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/two-new-commissioners-confirmed-in-port-st-mary/",
+      "published": "2026-12-03T21:45:54+00:00",
+      "summary": "No return to board for former DOI Minister",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359641-1.jpg"
+    },
+    {
+      "title": "New commissioner joins North Ward in Ramsey",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/new-commissioner-joins-north-ward-in-ramsey/",
+      "published": "2026-12-03T21:40:37+00:00",
+      "summary": "Nikola Brindley topped the poll",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359637-1.jpeg"
+    },
+    {
+      "title": "Result declared in Ramsey South Ward by-election",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/result-declared-in-ramsey-south-ward-by-election/",
+      "published": "2026-12-03T21:34:51+00:00",
+      "summary": "Two commissioners join the board",
+      "source": "Manx Radio",
+      "image": "https://mmo.aiircdn.com/61/6b11e39da9d566494a8.jpg"
+    },
+    {
+      "title": "Jessica Ball tops the poll in Garff by-election",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/jessica-ball-tops-the-poll-in-garff-by-election/",
+      "published": "2026-12-03T21:15:17+00:00",
+      "summary": "Laxey ward gains new commissioner in by-election",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359640-1.jpeg"
+    },
+    {
+      "title": "Result declared in Arbory by-election",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/result-declared-in-arbory-by-election/",
+      "published": "2026-12-03T20:54:18+00:00",
+      "summary": "Rachel Reilly topped the poll",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359639-1.jpg"
+    },
+    {
+      "title": "New commissioner elected in Peel",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/new-commissioner-elected-in-peel/",
+      "published": "2026-12-03T20:49:49+00:00",
+      "summary": "Seat was vacant following House of Keys election",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359642-1.jpeg"
+    },
     {
       "title": "EVF signals pre-Christmas drop in fuel prices",
       "link": "https://www.manxradio.com/news/isle-of-man-news/evf-signals-pre-christmas-drop-in-fuel-prices/",
@@ -95,28 +183,12 @@
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359698-1.jpeg"
     },
     {
-      "title": "Douglas Bay Tramway insists horses 'deeply cared for' after animal rights criticism - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHRLbFpVVTJkb1c3NnNFdENvdFNpMGZsSU5CSGI1SUhRTzU0dm9nMFVCSTBxOHZaZkN6eEgwZ3M5bm15cW1UNW05NnNCV1kzZ19mbWIzWUxNTlM4Rl8yYkJQcXA1UTZvc1hHM2NuTE51VW45UWxhQzg4dDlrWTNfZU1lanphZUk4M3ktaklHY1RnbUtsQlE?oc=5",
-      "published": "2026-12-03T16:01:12+00:00",
-      "summary": "Douglas Bay Tramway insists horses 'deeply cared for' after animal rights criticism Yahoo",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Anniversary bus paint jobs didn't cost government",
       "link": "https://www.three.fm/news/isle-of-man-news/anniversary-bus-paint-jobs-didnt-cost-government/",
       "published": "2026-12-03T15:39:27+00:00",
       "summary": "Bus Vannin says new liveries on two vehicles to celebrate its anniversary this year cost £400.",
       "source": "Three FM",
       "image": "https://mm.aiircdn.com/3/5e05af6d7ca5b.jpg"
-    },
-    {
-      "title": "Isle of Man smallholder says some hens are still alive after bird flu cull - Isle of Man Today",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEhfWW02OGpWaWRFMENMUGxkSFdybGZZcXdJTDZSMXJ3cVBWcm5kalRoNmxYc25uNGhKNUhUblZITTJkeUlYc0RucFBkVkNJallJOUwtRW5rTVpZbkZEbHhoSUxtN1hkb0xFYkVaTFgzTldWVzgxel91eXhSX3BvYmJNT0lVczhNdURRd3pGX0Yyb0wwRmN2OVJialFKZXExZmJZV3JqX1NmX21PMUwxU0J5Yw?oc=5",
-      "published": "2026-12-03T15:32:38+00:00",
-      "summary": "Isle of Man smallholder says some hens are still alive after bird flu cull Isle of Man Today",
-      "source": "Google News",
-      "image": ""
     },
     {
       "title": "Fire service issued with advice after fish deaths",
@@ -167,14 +239,6 @@
       "image": "https://mmo.aiircdn.com/5/66eaa027e44bf.jpg"
     },
     {
-      "title": "Birchall joins forces with ZXMOTO for 2027 TT - Isle of Man Today",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaXVzXy03SmdERU01N3V1WUJRZmswZ3p2dW9tcTNjcUtZWEgwblo4alg4d1VLeW1jOGhIMTJEeUFfbHFWQ3BwdzB1TFB3MG9acGdJWERpaHJBMW1DYVhmS2dHNmctdkhvdU93U3hseFpuS3RYWmtWSHZYenZPZ3dFUUNGMTlmV0RLVkE?oc=5",
-      "published": "2026-12-03T13:14:34+00:00",
-      "summary": "Birchall joins forces with ZXMOTO for 2027 TT Isle of Man Today",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Welfare of Douglas tram horses \"regularly assessed\"",
       "link": "https://www.manxradio.com/news/isle-of-man-news/welfare-of-douglas-tram-horses-regularly-assessed/",
       "published": "2026-12-03T12:51:09+00:00",
@@ -183,28 +247,12 @@
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359632-1.jpeg"
     },
     {
-      "title": "Missing ballots and voters turned away: Isle of Man election report calls for change - Isle of Man Today",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkQxcjRnbXNoWE9WS2ZMaGR0T2FYSFFnX1h3M3dWZlNucnN6V0p4Uy03aEJxQ3V0VDJ1V1hBTDY1ZUpuNktEZl9oOVplYXdmQlA4bEhLZmtuY1dmSDV3aGdIUFlfcXYxTkJ6WmdmWTgzRHlkOF9QNWNQNXBUanBlMGtMRlY3ZnRXVDE4RVVzTzhfY3p4ZnFsdjdudGVxWmFhNXZ6LWhGZkZ1VGpscEVGUWtIQm5hdkZmYmgxdVRWdw?oc=5",
-      "published": "2026-12-03T12:47:32+00:00",
-      "summary": "Missing ballots and voters turned away: Isle of Man election report calls for change Isle of Man Today",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Last postal dates for Xmas released",
       "link": "https://www.three.fm/news/isle-of-man-news/last-postal-dates-for-xmas-released/",
       "published": "2026-12-03T12:16:37+00:00",
       "summary": "If you're sending Christmas cards to the UK, you have a fortnight from today to get them posted!",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/6b115d9ca0d4f1bc986.jpg"
-    },
-    {
-      "title": "Last postal dates for Xmas released - 3FM Isle of Man",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0Vac0E5RnJsMDVRREQ4NmJtcGNqY29vaU5nSkdCREg3Y08tT2wzTnB4WVB2T2o4QUVBV1RRUlltVzBwLUY1ak80TkwzTkNQQnpuZEIzLXRyMl9EelVuX0hWcUVlRC1PeHQ5SEctMHJWdGh4VTRaUUhOeU5wci1fUUhNMW5tZw?oc=5",
-      "published": "2026-12-03T12:16:00+00:00",
-      "summary": "Last postal dates for Xmas released 3FM Isle of Man",
-      "source": "Google News",
-      "image": ""
     },
     {
       "title": "Margaret Anderson Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy",
@@ -237,14 +285,6 @@
       "summary": "If you're taking your car to Liverpool soon, be prepared - as its on-street parking goes cashless.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/6b11431a897658f367f.jpg"
-    },
-    {
-      "title": "Isle of Man Government insists bird culls are carried out humanely after smallholder raises concerns - Isle of Man Today",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVUZBY2I1RUR0LVlnbFhRZktJd291dmN6Z3h1QURsSWROcFFUN214Zmk5QXZFYjA2SVRGOUVkMzJwbjRiSmFDNEY4TTR6clV0QkVQdkhnM09pbUhidU9HSWRCdm1MVkowQnB1eXQzeVg1b3pfZHV1NEpfOUNWLXR5Zi1rcmFOTTJFTTlmLWlROVRQYi1RWlhpX3JmRzkzUjdERTdOZVRrZEFvVTdVa2s2dVp5WHJRdC1TejdDNHRrdVNYNDBUUjlpNWhnY2hucms5WTd2aVhB?oc=5",
-      "published": "2026-12-03T10:02:43+00:00",
-      "summary": "Isle of Man Government insists bird culls are carried out humanely after smallholder raises concerns Isle of Man Today",
-      "source": "Google News",
-      "image": ""
     },
     {
       "title": "Polls open across the Island for local authority by-elections",
@@ -495,6 +535,14 @@
       "image": "https://mmo.aiircdn.com/5/6b101f0d50d262bd8b2.jpg"
     },
     {
+      "title": "SMT Racing return to Isle of Man TT sidecar class with Founds and Walmsley - Isle of Man Today",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3lhM2NuTmtDQzdOaGRpeDhkN2xwV2RqUklERUw2bU5YbnZTT0Ftdlh6OG1RaUgwcWtkaTF1V2FPdU4xTzI3eEZ5ckpHcFpmeGRUa0oxX1dHTThqaW8tT1NzSlRGX1YxdTdEWEV6OWVtRnJpYkVlMDJnM2dXNGNfRHlnMkNpSktZbEtkay1DV1ZQQXZ2cDV2OVpkY1FJVUxMeGhsUmxaMEdabmNXTl9adQ?oc=5",
+      "published": "2026-12-02T13:13:23+00:00",
+      "summary": "SMT Racing return to Isle of Man TT sidecar class with Founds and Walmsley Isle of Man Today",
+      "source": "Google News",
+      "image": ""
+    },
+    {
       "title": "Temporary traffic lights on Governor's Road for gas work",
       "link": "https://www.three.fm/news/isle-of-man-news/temporary-traffic-lights-on-governors-road-for-gas-work/",
       "published": "2026-12-02T13:05:00+00:00",
@@ -719,6 +767,14 @@
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/359070-1.jpeg"
     },
     {
+      "title": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd - Bluefield Daily Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUE9VOGZ5TDI1ZHA5QjZhNG8tRTY4V3pfNHFYZm5XQ3NqdDFLa05QQk4xVjFxdmk1eEVISlc0WEpGdENHamdyWld4LWtucHZFdXpQZVdQMTQ0bXktNEZFdHEwREN2bDVVcmxiS2xpbDF1RVNtb2Fmb08xRkJGcUxnZ0l6Y2dkSGdOaDV2UktOM2JwMU9LVWRfV1RvNlJUdnJtdUpuMGc5d1plbjFkUzJWemgtWkswZFYzOU14ZGVCRjRJcjVPTXpvUVczelBZRTZWU1J6Sno0cW94dHFxcFI1WEt5VVctLXkxX2hCTkRfNWw0QnlWMjFVdEZhYUg?oc=5",
+      "published": "2026-12-01T17:43:50+00:00",
+      "summary": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd Bluefield Daily Telegraph",
+      "source": "Google News",
+      "image": ""
+    },
+    {
       "title": "Road reopens following sinkhole repairs",
       "link": "https://www.three.fm/news/isle-of-man-news/road-reopens-following-sinkhole-repairs/",
       "published": "2026-12-01T16:55:27+00:00",
@@ -855,10 +911,10 @@
       "image": ""
     },
     {
-      "title": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd - STT Info",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS3FwUmI4ZnRFSlhNbFNka1U5MF9pZE5COEFzMEpHempkMFR2NUltR1dMay0xMkVBZ1BORE5QX2p3Q1lZTVQtRUZhaDZtT0t3bkJqZE5TaGJJQmJTdHMzXzEtd0JZeS1JSGtxdHJJd1F5ZFNXVUZKa250R3RGV2x2MmdXUU9Ic1hCalIzQUZBSmhqZkZybUY1SzZJQTMxOU15M1BQbFJ6WHNLRU12TWgybFVPemxaMlJTb1VrRFQ2SUF1VzF3MXRwbmRETkhEMWR0cGQ3MlptVUNqQU1aYW9CcC1iTG1CU1hjQmhYaEJwdjVEeFZGNXZQa2p2TWdoS1dHOWVTUkVTRm0?oc=5",
+      "title": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd - AFP.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZy1WYXgwNXNQYkJrX1V3T0ItTzdpd2dUelNpb0N2S0x2bzJYdEw0bk84dF9GbUtPOXZlaDdzRWtxMHFhWVpaczQzdHV6LWlxRm9xTmNPVWpCb19VdDJpbTVuWXRkQ1pyV3lGUkhPNVFYenJLbWxQRi01YmJxaVFma3JiYzhsQlZSN2V1bDFKNzJwQVFJSWRoZS1MM2hDTUZhZnk1amlvSjNWVXdrOWdDUkV1eHpCOWpqTFNyVg?oc=5",
       "published": "2026-12-01T13:00:00+00:00",
-      "summary": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd STT Info",
+      "summary": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd AFP.com",
       "source": "Google News",
       "image": ""
     },
@@ -927,26 +983,10 @@
       "image": "https://mmo.aiircdn.com/5/6b0ea8f4165c36881ae.jpg"
     },
     {
-      "title": "Entries open for 2027 Isle of Man TT Races - Manx Radio",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ3VZaUpnMlpsYnl0cUlMeU0tU091alhiUlc3NFBmcWx4TDZaXzlvS1BkSThmcHJLQ0NnZmpPWFNrNGEwR0xvNjJjUjRyRWFTWGszX2V6NzlPT0ZTM0k0OHptYllTWk8yQ1NkRldFRGgzMGJnYldsbnFqS3FDWHpnM3Uwd050Mlh4X2R1aVkzZjlib0I5VHpR?oc=5",
-      "published": "2026-12-01T10:30:00+00:00",
-      "summary": "Entries open for 2027 Isle of Man TT Races Manx Radio",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Isle of Man extends review period for Mooir Vannin Offshore wind farm decision - TGS 4C Offshore",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMC1XMHQzeWNFRk5ienRET1Nvd01nX25YeXBoWW9MR0RUeFhoaUFLUnFzZFRXbzF6Z0M4WDNpZWRNenBOU01Wa0ZGUno5bzBpa09ycWJpaG1oQUpuT0hlbmNXUmZRcG5KWTVfaWlWYjNuNG9xTGFoa2t3SUhxeUJobXc0U05xR0hHb0JKYWRjOEh5RTNKQjJ0V2NaUEppWENrNERja2E2NTB1YV81T3M0LU9Bc2x1X01CQkJV?oc=5",
       "published": "2026-12-01T10:26:27+00:00",
       "summary": "Isle of Man extends review period for Mooir Vannin Offshore wind farm decision TGS 4C Offshore",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "Isle of Man launches global competition to improve patient care - Care Home Professional",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxekFUeENYR1kyYzY5VkZGQzczdmMydjk4X1Jya2xLZURsdjZfNjR1dmN6ZFUxTzFGeHdIekZyNWVWeVVzS0szeXVqVkozTnB1bmdsSmFlMzF6WmdwZFdKLTN2Qi1lbkM3VnZ0ZmItdFFQa3g2V3Jv?oc=5",
-      "published": "2026-12-01T09:26:08+00:00",
-      "summary": "Isle of Man launches global competition to improve patient care Care Home Professional",
       "source": "Google News",
       "image": ""
     },
@@ -997,6 +1037,14 @@
       "summary": "The House of Keys sits later, with just six questions on its agenda.",
       "source": "Three FM",
       "image": "https://mm.aiircdn.com/3/973265.jpg"
+    },
+    {
+      "title": "Jeremy Clarkson bought a lighthouse property on the Isle of Man and fenced off a coastal path after walke - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQNS1EODJzcWpfWEc1QWIyTjlacVY3ZnkzSkRTSFZCeWVFU0tjaUxqQVlLaUFaUUkyd2NEWjZyU3R3c29XN194ZmNEMEVXTHBsQW5DMUdwMFVCSnZBdERNamFmMHgtUUU5ZGRVQ21icF9iVXBHRnVUQ3J5TkNBc2h5eVJ4dmxvT21qWWpjbjhNMWo0WmZBNTZHSGk0aWZHZ3g1N2ZUZ2RzcnQtN1hEVmduN1pZUFFVQ0xqS2xsLWlKVFM5LXZTUU5IZEpqZ1lHWUJXUnE3XzJ4aDdLdHlNQWpmMHp6VlNoeDd0alpDRjRobkU3MGU0b0dGTjBOY3A0MGRENm9DT2E3dWpSUElWVDNMQV9KdmdyWW5vbGNGdEx3bVdaSUR4RTRDWkpIUGpVOGdkMmxHLWZCaDlKUEIzMFI1S1E2MHZpZWpnbWpUZDhDbVYwaGtLdXkxNGlOaDluZUFtWUtub3R0Q25DUUxRWDFQM9IB9gJBVV95cUxOOElXWWl0clJVbGI2bWx0Sld1MUVNYjNlZmdFODRqaERvQUxwdkVsOWZRcGpLSk9BdktaT0dXWGZOVHFKcUo2QzY2Y2htQV9PbGNjQVdTSXZvRmpQV25TTDV5WlVIS2tJYktBRmxCdjg0Q1lUT3JHeDdLRWNEVmJDYU5fb2o5OFhuYlJWZ1pFNElDWllEX3dYbGdsNk5BRE9GaDBaaWNlcHJrZ0V2Y0hTajFmLTFVM0hWRmVQX0RVNWhWTndLb2NkS1dKelhGRS1oejNWYnAwUWlBVmcxN0c1SVpmTDBRb2w1QjgzZWcxMllvY3JxamRyU1BFSktPOWhXVVl5amZXVTEtbnpnYnc2TEZzTjlUREpqejRQNjUzNEp0ZWRqT1Y4V1QxM1RXV2VYaWJiM0ZwMmFEVzg4TFNuTjhfLUJFdE5QR095Y0xsRkVmS3JLcFJGOUVRVlc3ZE5IREZrUl9GOW1Oakt0UkJUWS1JTTJQQQ?oc=5",
+      "published": "2026-12-01T07:07:00+00:00",
+      "summary": "Jeremy Clarkson bought a lighthouse property on the Isle of Man and fenced off a coastal path after walke The Times of India",
+      "source": "Google News",
+      "image": ""
     },
     {
       "title": "Manx relief team heads for Ukraine",
@@ -1159,14 +1207,6 @@
       "image": ""
     },
     {
-      "title": "Isle of Man TT announces new leadership team as Gary Thompson prepares to step down - Visordown",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWDBVYTFWdm9YbHNVZjd3NnFOamlsaktvaC00Y3B3VnBjNmNqN1ZOZEIxUmVnT0lrUVN5c3RLbUNmbHJ4bk5qVHFBbGotTVRjbF9KNE82QUpsaG1hdTJteGJFQnJjTFY5LVl6Um90d19RSWxqX1A0dDVJQ3V5bE12cHI3b0ZyZmpjb3FLQWpqREFENTNYdjJWd0t2UkVLb09SZU5yNy1FdGE?oc=5",
-      "published": "2026-11-30T14:00:00+00:00",
-      "summary": "Isle of Man TT announces new leadership team as Gary Thompson prepares to step down Visordown",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Douglas ice rink given the green light",
       "link": "https://www.manxradio.com/news/isle-of-man-news/douglas-ice-rink-given-the-green-light/",
       "published": "2026-11-30T13:45:04+00:00",
@@ -1189,46 +1229,6 @@
       "summary": "The National Sports Centre in Douglas has announced that its leisure pool will close to the public starting from 1pm today for maintenance, Monday, November 30.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/634427983bd51.jpg"
-    },
-    {
-      "title": "Commissioners \"impartial\" after candidates' unauthorised use of village logo",
-      "link": "https://www.three.fm/news/isle-of-man-news/commissioners-impartial-after-candidates-unauthorised-use-of-village-logo/",
-      "published": "2026-11-30T12:43:42+00:00",
-      "summary": "Port St Mary Commissioners have issued a statement distancing themselves from candidates in this week's by-election.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6863860e5626e.jpg"
-    },
-    {
-      "title": "New clerk of the TT course named",
-      "link": "https://www.three.fm/news/isle-of-man-news/new-clerk-of-the-tt-course-named/",
-      "published": "2026-11-30T12:10:19+00:00",
-      "summary": "The new man in charge of deciding whether TT racing can go ahead has been named.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0d67a4c2a607c77fe.jpg"
-    },
-    {
-      "title": "Isle of Man TT Races announces new 'leadership structure'",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/isle-of-man-tt-races-announces-new-leadership-structure/",
-      "published": "2026-11-30T12:07:23+00:00",
-      "summary": "Head of race delivery and new clerk of the course appointed",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358685-1.jpeg"
-    },
-    {
-      "title": "Isle of Man TT Races announces new 'leadership structure' - Manx Radio",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkd4QmRkbEVIakdmZUgxeXViMEIyWGxSNWlXTEpUQ1V3OVNnRVp0Rk12MjJUWlF5TDlDSHg2TWxVZzFwNlBybmJsWjJUZ2hIWnFpcE12WDR1cVhLcVZaTGhuV3VUZWR2MmJrb0tKRmNtOV9CS0F1TDZvSnBuSUFMdGZUV1BVajJoR0l4NnhuWTBnampyMUwzdmN2TUxiMmJZZENhM0wyZw?oc=5",
-      "published": "2026-11-30T12:07:00+00:00",
-      "summary": "Isle of Man TT Races announces new 'leadership structure' Manx Radio",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "NEW LEADERSHIP STRUCTURE FOR TT RACE ORGANISER - TT Races",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRU15WWV5NlVFVERlNzJSUEIycEl3SDBEUV9DdzJQUVhmS1MzTUZuTTlDM3BGQXRCbzI1LWNaN0RHaDViVFJuaTFLYlN4YWtzd2M3TkRLcU84Y1l0V1FNbF9ETnFJM2xFY3NMclBucWlVdzJYWFNYVkw2YkNfbDdhMTVJSXZEQ2J2Vk05TmktUQ?oc=5",
-      "published": "2026-11-30T12:02:46+00:00",
-      "summary": "NEW LEADERSHIP STRUCTURE FOR TT RACE ORGANISER TT Races",
-      "source": "Google News",
-      "image": ""
     }
   ]
 }
