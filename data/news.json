@@ -1,6 +1,6 @@
 {
   "title": "Isle of Man news - aggregated",
-  "generated_at": "2026-12-05T14:59:03.646185+00:00",
+  "generated_at": "2026-12-05T23:54:09.741986+00:00",
   "item_count": 150,
   "feeds": [
     {
@@ -31,12 +31,20 @@
   ],
   "items": [
     {
-      "title": "Isle of Man table tennis team dominate Halton in British league - Isle of Man Today",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaFF4Nngwc0VjM3ZjSFMxOFhESVFxcTBmWVBUUkRJNVg5UGJtSDA5Ml8tek1yWERtaElHOU1YS2V1V0U4NlV1UXRPRG10Qk83ajlUNkFuWHlndnhMNG9vWm5URlBRR1N6ZkFPWE5KTHItei11S0V5TmJsckFkcFdkTEludVIwaE9MTEZVdkFEajNiczdZY1dyamhId3I2cDIyZ21LSkgtd1ZyQ3NseXowclNFRlFaZmM?oc=5",
-      "published": "2026-12-05T14:02:32+00:00",
-      "summary": "Isle of Man table tennis team dominate Halton in British league Isle of Man Today",
-      "source": "Google News",
-      "image": ""
+      "title": "Douglas Council rents to rise by 5.1% from April",
+      "link": "https://www.three.fm/news/isle-of-man-news/douglas-council-rents-to-rise-by-5-1-from-april/",
+      "published": "2026-12-05T18:00:00+00:00",
+      "summary": "Council rents in Douglas are to go up by 5.1 per cent.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/65a644423c6c1.jpg"
+    },
+    {
+      "title": "Free flu jabs offered to Island farm and poultry workers",
+      "link": "https://www.three.fm/news/isle-of-man-news/free-flu-jabs-offered-to-island-farm-and-poultry-workers/",
+      "published": "2026-12-05T17:00:00+00:00",
+      "summary": "Do you work with poultry or livestock?",
+      "source": "Three FM",
+      "image": "https://mm.aiircdn.com/3/453172.jpg"
     },
     {
       "title": "Manx roads to get a festive glow-up as Tractor Run returns",
@@ -69,14 +77,6 @@
       "summary": "Two systems to be implemented by winter 2027",
       "source": "Manx Radio",
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358941-1.jpeg"
-    },
-    {
-      "title": "£4 million to be spent on technology to improve emergency response - Manx Radio",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDZyMTJXYWNaU2NYRDZCdktfRHk0cmF1SXNVeEZJcmtNbS1OdjdUbTJ0cVBfUS1NM1JkLV9zUjNHN2hBZ1NWNVFHbUFjajRNbzJNTEtFNkJBMVVpYlI1dUdYWmo3MFRLaEtUc1puaEtqLTRvaS1ZWGVBYlJwZzJsZ1RXOFBtQU5ESk0xSDRUVVc4MWZMRi1lVnVfbGx5SGpuZTV0UmhVS1RYcm14Z2hIc21GbWU?oc=5",
-      "published": "2026-12-05T10:15:00+00:00",
-      "summary": "£4 million to be spent on technology to improve emergency response Manx Radio",
-      "source": "Google News",
-      "image": ""
     },
     {
       "title": "Isle of Man Government to engage with UK over potential TV licence changes - Isle of Man Today",
@@ -183,14 +183,6 @@
       "image": ""
     },
     {
-      "title": "SMT RACING AND ROB HODSON SET SIGHTS ON FIFTH TT CAMPAIGN TOGETHER - TT Races",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0t6RDh1UmYzTnBiX25sWjJIVjFCYkxobmZxWjQtSFhKaWxJX2M3WTc3QkphVXpLcWxYWE02NkdyQnMtM0RvcnFoN1RJVk1OQ3ppdUczZk92eUJmSDFtRC1Rc3Jvbkc0UG83ZkV2Z09TSnlsSkV5ajBRU0FEMmVKbkVjNC1VM0d4QldQNnZJaVp6VTAwQzVhbkJmR3VpRzcyWF9FSlduLXpzQQ?oc=5",
-      "published": "2026-12-04T16:07:21+00:00",
-      "summary": "SMT RACING AND ROB HODSON SET SIGHTS ON FIFTH TT CAMPAIGN TOGETHER TT Races",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Manx musician calls for fairer pay for artists on Spotify",
       "link": "https://www.manxradio.com/news/isle-of-man-news/manx-musician-calls-for-fairer-pay-for-artists-on-spotify/",
       "published": "2026-12-04T15:55:59+00:00",
@@ -277,14 +269,6 @@
       "summary": "The only licensed chippy on the Island is to shut after more than five years in business.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/6b12a499eab219c1c27.jpg"
-    },
-    {
-      "title": "Colin McQuillan Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ1l3MERPV21IZk8zd1pXdWdiRzBicGt5QldGVmRtY2JHazZ4UUkwRmJpbVR2SjRKeHN0cGtNdGc3dDlmNnk5TDAyQ2V3Snp4M3dqZ2tHUVZqLW9GcDNGc2dkbkpyRUM3Tko2X29iSlMyMTZyQTJtcDJ1Ulk0a2hkQVMxbXhDUWNiaXkxQXNKYTN5U053?oc=5",
-      "published": "2026-12-04T11:21:44+00:00",
-      "summary": "Colin McQuillan Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
-      "source": "Google News",
-      "image": ""
     },
     {
       "title": "Holy Crepe van up for sale",
@@ -575,6 +559,46 @@
       "image": "https://mmo.aiircdn.com/5/6b115d9ca0d4f1bc986.jpg"
     },
     {
+      "title": "Patrick Carroll Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2ZPcFNqbmhYWV9vN1BseEt0bU5YOUNHemtMM2hKRFJPaVlxMEYyX2o4LU5KNDhQQTFEajRTT0N3bmJNcjZIdVdhZnZZcU9zX1NrMjdaekxjOTZ1Y1BvTWNWX2FyQWh6MnI3eFhLbXZiTy1yV0N2Ni1OUkx2SlBUQmdrUi1CRk93b3RsTEl2bFRyWGNW?oc=5",
+      "published": "2026-12-03T11:48:27+00:00",
+      "summary": "Patrick Carroll Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Florence Collister Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObi1rbWpSaDRIY2lJcHhJb1RxYTY0UnNzSDk0ZDdld3ZoMi1BcW5HZkpSX2luWGswVkVNbXNiaTZOblF2N1hNRTNjSmZSUGtrd0loRXM3RWpMbk1KNkRBeFp4SFFocm1YU0c0dUhCdDdkVjVKZmduTXZvT2E4UkctT1daakU5ZEh0VkVPbEhOdWNrcF84T0hXcg?oc=5",
+      "published": "2026-12-03T11:48:27+00:00",
+      "summary": "Florence Collister Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Leon Quayle Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOHlMbXNJMUtZVGU1Rlhwd29hX3FGQ2hIQTRjQXl1TUNPSjlGWkRNU0Jhem4tMGF1VzN6ZGxhczQwR0RGek90U1ptdklVNWd3TElUTS04eGJISnFBdkN3RzV5aTZJMEFtTVRlTHl3U2JqNWdfVjVmQ2JpZU91T3ZYaDV0WEotc09UU1RJYzBCTQ?oc=5",
+      "published": "2026-12-03T11:48:27+00:00",
+      "summary": "Leon Quayle Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Winnie COOK Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRlhYeTBvTjZGSEo4NnB6RVVMNHNvVkdkeFFidDY4N2t4aGZMbEQtdGx3ZFkydDN6X1ozbC0zb3dXVmNZLWRhYm5PTjVOWWtreHRfMDVLZjF5Z21McDYwc0FtRFlDeWVtMmM3aHhuUnkwMzFKVXJpYlh1b2pweWpqRG9hb2ZhLW5kbHNadE03cw?oc=5",
+      "published": "2026-12-03T11:48:27+00:00",
+      "summary": "Winnie COOK Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Juan Gell Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN01mQ3RyVEtWUXotMElwTTBNeVQzUDBDU0xybVk5cFREZU9mcHY2UGdNU25mazNNcC1kR1JhbGlvUm1QVUtoMUN3ekhsaXZPOFUydWpPLWZoZ3BKcnp5WU5GMEs4Wmg1R2duV2RtcGVrWDNwQnpPWUVsVkFsdkFtbFZ1dVE1WWZqQkhyQg?oc=5",
+      "published": "2026-12-03T11:48:26+00:00",
+      "summary": "Juan Gell Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
+      "source": "Google News",
+      "image": ""
+    },
+    {
       "title": "Manx brewer strikes gold at British Guild of Beer Writers Awards",
       "link": "https://www.manxradio.com/news/isle-of-man-news/manx-brewer-strikes-gold-at-british-guild-of-beer-writers-awards/",
       "published": "2026-12-03T11:34:21+00:00",
@@ -597,6 +621,14 @@
       "summary": "If you're taking your car to Liverpool soon, be prepared - as its on-street parking goes cashless.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/6b11431a897658f367f.jpg"
+    },
+    {
+      "title": "Polls close in local authority by-elections - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxZVlYLWp0djNNbW5BNDluTWUxSnZ5enFGcGw0M0NLalRTakVUdXNLN1ZGaVpTek5DdU04NjRlLXZWSngtamROdlBTU0NCZUt0Rm9SaVRWS2lkTVE?oc=5",
+      "published": "2026-12-03T08:53:39+00:00",
+      "summary": "Polls close in local authority by-elections BBC",
+      "source": "Google News",
+      "image": ""
     },
     {
       "title": "Polls open across the Island for local authority by-elections",
@@ -1151,6 +1183,14 @@
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358988-1.jpg"
     },
     {
+      "title": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDktQWJCSXNzeUR4SDNrUTc5ckF1SlNLSnkzamFaUEF0VEptWk1FMDljWld4Vk92YnNEb2w1bVZvM3U2cDJrakVoNkJNNTBzSEpmSkMxcVFYZEhycENYMWJVdUNfWlY5R2FBOGN3N2VUOS1qaUdBMlZDRm5mUEtuZVIzVmkxRlVmZmdnTXNwSFNtOXRCanotdHpB?oc=5",
+      "published": "2026-12-01T13:00:00+00:00",
+      "summary": "Sure advances 5G expansion across Guernsey, Jersey and the Isle of Man with Adtran and Fibre Technologies Ltd Yahoo Finance",
+      "source": "Google News",
+      "image": ""
+    },
+    {
       "title": "Car sales business announces it's to shut",
       "link": "https://www.three.fm/news/isle-of-man-news/car-sales-business-to-shut/",
       "published": "2026-12-01T12:58:13+00:00",
@@ -1189,46 +1229,6 @@
       "summary": "Hackers have broken into Whatsapp to try to defraud campers in Laxey, say commissioners.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/6b0eb8474dbca81f3cb.jfif"
-    },
-    {
-      "title": "Last chance until February to get rid of bush clippings",
-      "link": "https://www.three.fm/news/isle-of-man-news/last-chance-until-february-to-get-rid-of-bush-clippings/",
-      "published": "2026-12-01T11:48:33+00:00",
-      "summary": "If you're trimming your bush in the Island's capital, it's the last change to have the council pick up the clippings.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/69678fbb50aa8.jpg"
-    },
-    {
-      "title": "Committee wants to hear positive and negative experiences of safeguarding",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/committee-wants-to-hear-positive-and-negative-experiences-of-safeguarding/",
-      "published": "2026-12-01T11:33:50+00:00",
-      "summary": "Submission deadline closes later this month",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358924-1.jpg"
-    },
-    {
-      "title": "Joe Locke shares World AIDS Day message",
-      "link": "https://www.three.fm/news/isle-of-man-news/joe-locke-shares-world-aids-day-message/",
-      "published": "2026-12-01T11:02:17+00:00",
-      "summary": "Manx star Joe Locke has issued a message for World AIDS Day.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0ea8f4165c36881ae.jpg"
-    },
-    {
-      "title": "Road to close for biker Santas this weekend",
-      "link": "https://www.three.fm/news/isle-of-man-news/road-to-close-for-biker-santas-this-weekend/",
-      "published": "2026-12-01T09:09:13+00:00",
-      "summary": "A road in Douglas city centre will shut this weekend - as hundreds of Santas take to their motorbikes!",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6adafce51398660d774.jpg"
-    },
-    {
-      "title": "Dalby sinkhole unlikely to be fixed soon, says DOI",
-      "link": "https://www.three.fm/news/isle-of-man-news/dalby-sinkhole-unlikely-to-be-fixed-soon-says-doi/",
-      "published": "2026-12-01T08:42:27+00:00",
-      "summary": "A sinkhole in the west of the Island may not be fully fixed until next spring.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6b0e8852b634e362e01.jfif"
     }
   ]
 }
