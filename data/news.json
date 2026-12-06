@@ -1,6 +1,6 @@
 {
   "title": "Isle of Man news - aggregated",
-  "generated_at": "2026-12-06T14:58:53.132209+00:00",
+  "generated_at": "2026-12-06T23:59:10.796734+00:00",
   "item_count": 150,
   "feeds": [
     {
@@ -30,6 +30,38 @@
     }
   ],
   "items": [
+    {
+      "title": "Owner of culled birds sets up fundraiser",
+      "link": "https://www.three.fm/news/isle-of-man-news/owner-of-culled-birds-sets-up-fundraiser/",
+      "published": "2026-12-06T18:00:00+00:00",
+      "summary": "An online fundraiser's been launched to help a smallholder in the north of the Island.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b13d167bd9e9abaa88.png"
+    },
+    {
+      "title": "Mircopub calls last orders",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/mircopub-calls-last-orders/",
+      "published": "2026-12-06T17:47:17+00:00",
+      "summary": "It first opened its doors in 2016",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/360504-1.jpg"
+    },
+    {
+      "title": "Isle of Man’s only micropub closes permanently after 10 years - Isle of Man Today",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTTVsUU5YS1ZRbjIxdXJhOTcxMW1IMlY2WFhqWldqemVwX3NpNWhzY2g3ejA1NEpPQnMzNjBqRlN5b3ZYNjlPRFdvSW56XzRvMjBzM1lzS1ZxdFppWFk4OFRtRmlGQXV4YnRMVGEtRmJtR3h4SGk5UFdxUEtjS0xlOWxmdnBmdkQ0ZDhjNWtiSmxIbWg2TmFUZEdseTVRX1I0?oc=5",
+      "published": "2026-12-06T16:58:03+00:00",
+      "summary": "Isle of Man’s only micropub closes permanently after 10 years Isle of Man Today",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Last Christmas posting dates announced for international parcels",
+      "link": "https://www.three.fm/news/isle-of-man-news/last-christmas-posting-dates-announced-for-international-parcels/",
+      "published": "2026-12-06T15:00:00+00:00",
+      "summary": "If you're sending parcels to loved ones abroad for Christmas, time's running out!",
+      "source": "Three FM",
+      "image": "https://mm.aiircdn.com/3/5837e904370e7.jpg"
+    },
     {
       "title": "MHK questions disabled parking badges",
       "link": "https://www.three.fm/news/isle-of-man-news/mhk-questions-disabled-parking-badges/",
@@ -61,14 +93,6 @@
       "summary": "Quirky Teapot will cease trading on or before 19 December",
       "source": "Manx Radio",
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/360415-1.jpg"
-    },
-    {
-      "title": "From Austria to Isle of Man TT: Klaus Klaffenböck’s new book details fascinating racing career - Isle of Man Today",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMHpNejVRdzkxOWt4VmZTSmYzb1l5YVlHSEtfc1ZZanBuNEpBZjBDRzBZRzBQWDJPUFdSR1NBZG9seUNxb1lVWGluX0k2SjE2Vi02eUktUE1MREhNSDZwYjhDdDhMMl9jcTVHOVk2UncxaGItTlpVOXo4YzNzM1FRYzhXOFRwQ1A5Y3ZqTXBZaGxOb1otaS10TFJqZmlLbUhPNkdwTHRLVkdkV0pyU05MYlpjVm9kTHdyYVFra1JyOTk5UkM0d1ZBVTh0eFVMTXBuM2xmWmRDWGRVVUFT?oc=5",
-      "published": "2026-12-06T09:02:36+00:00",
-      "summary": "From Austria to Isle of Man TT: Klaus Klaffenböck’s new book details fascinating racing career Isle of Man Today",
-      "source": "Google News",
-      "image": ""
     },
     {
       "title": "Manxman returns to Douglas",
@@ -215,10 +239,10 @@
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/360061-1.JPG"
     },
     {
-      "title": "Eight new commissioners to take up posts - BBC",
+      "title": "Eight new Isle of Man commissioners to take up posts - BBC",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xUmR3bUhfWGNQb09pb2dieDgxWW4wSUpERGEzQXkzSVBiUzlkSk84ZmJpbFdKR09MM3BUbGJyVnRDY2t5OE1QTVZZTndzZUFMU1VmM2J2OGJDajg?oc=5",
       "published": "2026-12-04T17:18:20+00:00",
-      "summary": "Eight new commissioners to take up posts BBC",
+      "summary": "Eight new Isle of Man commissioners to take up posts BBC",
       "source": "Google News",
       "image": ""
     },
@@ -237,6 +261,14 @@
       "summary": "The price of getting married is set to rise - along with the cost of funerals.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/675152edb5369.jpg"
+    },
+    {
+      "title": "UK's Loganair to resume Isle of Man-Belfast City flights - ch-aviation",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcURHcVQ2WUZfMDBxUkxUZlR2ZDBFVFczdGZkcC1uOG95QkJLM3UwZXFXY0F1TklwSE9GX3J6aGlxYXY4bmhiallySHlibU43eHZxZl9PS1hKa1VpV1RFeTRKMXB0X2NlemF1NU9hQy14eGdzWWhXTGJobXp1bTU3VDhIZEx3ZGl1Wjh1NFFTdG1XZ3ZfMFZtNkF5RQ?oc=5",
+      "published": "2026-12-04T16:23:22+00:00",
+      "summary": "UK's Loganair to resume Isle of Man-Belfast City flights ch-aviation",
+      "source": "Google News",
+      "image": ""
     },
     {
       "title": "Manx musician calls for fairer pay for artists on Spotify",
@@ -615,46 +647,6 @@
       "image": "https://mmo.aiircdn.com/5/6b115d9ca0d4f1bc986.jpg"
     },
     {
-      "title": "Patrick Carroll Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2ZPcFNqbmhYWV9vN1BseEt0bU5YOUNHemtMM2hKRFJPaVlxMEYyX2o4LU5KNDhQQTFEajRTT0N3bmJNcjZIdVdhZnZZcU9zX1NrMjdaekxjOTZ1Y1BvTWNWX2FyQWh6MnI3eFhLbXZiTy1yV0N2Ni1OUkx2SlBUQmdrUi1CRk93b3RsTEl2bFRyWGNW?oc=5",
-      "published": "2026-12-03T11:48:27+00:00",
-      "summary": "Patrick Carroll Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "Florence Collister Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObi1rbWpSaDRIY2lJcHhJb1RxYTY0UnNzSDk0ZDdld3ZoMi1BcW5HZkpSX2luWGswVkVNbXNiaTZOblF2N1hNRTNjSmZSUGtrd0loRXM3RWpMbk1KNkRBeFp4SFFocm1YU0c0dUhCdDdkVjVKZmduTXZvT2E4UkctT1daakU5ZEh0VkVPbEhOdWNrcF84T0hXcg?oc=5",
-      "published": "2026-12-03T11:48:27+00:00",
-      "summary": "Florence Collister Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "Leon Quayle Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOHlMbXNJMUtZVGU1Rlhwd29hX3FGQ2hIQTRjQXl1TUNPSjlGWkRNU0Jhem4tMGF1VzN6ZGxhczQwR0RGek90U1ptdklVNWd3TElUTS04eGJISnFBdkN3RzV5aTZJMEFtTVRlTHl3U2JqNWdfVjVmQ2JpZU91T3ZYaDV0WEotc09UU1RJYzBCTQ?oc=5",
-      "published": "2026-12-03T11:48:27+00:00",
-      "summary": "Leon Quayle Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "Winnie COOK Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRlhYeTBvTjZGSEo4NnB6RVVMNHNvVkdkeFFidDY4N2t4aGZMbEQtdGx3ZFkydDN6X1ozbC0zb3dXVmNZLWRhYm5PTjVOWWtreHRfMDVLZjF5Z21McDYwc0FtRFlDeWVtMmM3aHhuUnkwMzFKVXJpYlh1b2pweWpqRG9hb2ZhLW5kbHNadE03cw?oc=5",
-      "published": "2026-12-03T11:48:27+00:00",
-      "summary": "Winnie COOK Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
-      "source": "Google News",
-      "image": ""
-    },
-    {
-      "title": "Juan Gell Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today - Legacy obituary",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN01mQ3RyVEtWUXotMElwTTBNeVQzUDBDU0xybVk5cFREZU9mcHY2UGdNU25mazNNcC1kR1JhbGlvUm1QVUtoMUN3ekhsaXZPOFUydWpPLWZoZ3BKcnp5WU5GMEs4Wmg1R2duV2RtcGVrWDNwQnpPWUVsVkFsdkFtbFZ1dVE1WWZqQkhyQg?oc=5",
-      "published": "2026-12-03T11:48:26+00:00",
-      "summary": "Juan Gell Obituary (2026) - Isle of Man, Isle of Man - Isle of Man Today Legacy obituary",
-      "source": "Google News",
-      "image": ""
-    },
-    {
       "title": "Manx brewer strikes gold at British Guild of Beer Writers Awards",
       "link": "https://www.manxradio.com/news/isle-of-man-news/manx-brewer-strikes-gold-at-british-guild-of-beer-writers-awards/",
       "published": "2026-12-03T11:34:21+00:00",
@@ -677,14 +669,6 @@
       "summary": "If you're taking your car to Liverpool soon, be prepared - as its on-street parking goes cashless.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/6b11431a897658f367f.jpg"
-    },
-    {
-      "title": "Polls close in local authority by-elections - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxZVlYLWp0djNNbW5BNDluTWUxSnZ5enFGcGw0M0NLalRTakVUdXNLN1ZGaVpTek5DdU04NjRlLXZWSngtamROdlBTU0NCZUt0Rm9SaVRWS2lkTVE?oc=5",
-      "published": "2026-12-03T08:53:39+00:00",
-      "summary": "Polls close in local authority by-elections BBC",
-      "source": "Google News",
-      "image": ""
     },
     {
       "title": "Polls open across the Island for local authority by-elections",
@@ -1229,6 +1213,22 @@
       "summary": "Met office issues another yellow weather warning",
       "source": "Manx Radio",
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358987-1.jpeg"
+    },
+    {
+      "title": "Urgent inquiry launched into missing polling cards",
+      "link": "https://www.three.fm/news/isle-of-man-news/urgent-inquiry-launched-into-missing-polling-cards/",
+      "published": "2026-12-01T13:29:49+00:00",
+      "summary": "Some Arbory Parish residents have not yet received their polling cards with days to go before this Thursday's local election.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/67fdf7f0d008b.jpg"
+    },
+    {
+      "title": "Vice-Chair of Onchan Commissioners resigns from board",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/vice-chair-of-onchan-commissioners-resigns-from-board/",
+      "published": "2026-12-01T13:27:49+00:00",
+      "summary": "Dr Scott Wilson joined the board in 2024",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/358988-1.jpg"
     }
   ]
 }
