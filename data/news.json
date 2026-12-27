@@ -1,6 +1,6 @@
 {
   "title": "Isle of Man news - aggregated",
-  "generated_at": "2026-12-27T12:27:27.940254+00:00",
+  "generated_at": "2026-12-27T21:57:19.529433+00:00",
   "item_count": 150,
   "feeds": [
     {
@@ -31,6 +31,54 @@
   ],
   "items": [
     {
+      "title": "Port Erin getting a new shop",
+      "link": "https://www.three.fm/news/isle-of-man-news/port-erin-getting-a-new-shop/",
+      "published": "2026-12-27T17:55:00+00:00",
+      "summary": "Port Erin will be getting a new shop in the new year.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b2d072101976e8f8d5.jpg"
+    },
+    {
+      "title": "Early spike in debt advice requests takes charity 'by surprise' - Buttondown",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS01iNUxkbVlaSnF3bmhSdXV2V0Q1UEU3WVVJSmJFcHQxNnFRb3JGejhHYW9SaDZNTlczQl8wbERTQy1BQUtybU9ReDA1dlN5M1QyWTEyaEhVZWxkSWZDbG9WUmxwQ3VzcEtMREkzaWo0bE5PMzNCQjFJYk16OU54ZGN1RHhUNWpONXR1ZGhaRXpfU1BRZHc4?oc=5",
+      "published": "2026-12-27T17:51:49+00:00",
+      "summary": "Early spike in debt advice requests takes charity 'by surprise' Buttondown",
+      "source": "Google News",
+      "image": ""
+    },
+    {
+      "title": "Katie Hopkins singles out Manx residents in Xmas enemies message",
+      "link": "https://www.three.fm/news/isle-of-man-news/katie-hopkins-singles-out-manx-residents-in-xmas-enemies-message/",
+      "published": "2026-12-27T15:55:00+00:00",
+      "summary": "Two Island residents have felt the sharp side of Katie Hopkin's tongue in a Christmas message.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b2d058ed1791bb0482.jpg"
+    },
+    {
+      "title": "Douglas creperie announces closure",
+      "link": "https://www.three.fm/news/isle-of-man-news/creperie-announces-closure/",
+      "published": "2026-12-27T14:46:35+00:00",
+      "summary": "A hospitality business in Douglas says it's shut down.",
+      "source": "Three FM",
+      "image": "https://mmo.aiircdn.com/5/6b31246741ee5914121.jpg"
+    },
+    {
+      "title": "Staff illness impacting deliveries at Isle of Man Creamery",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/staff-illness-impacting-deliveries-at-isle-of-man-creamery/",
+      "published": "2026-12-27T13:20:31+00:00",
+      "summary": "Some customers won't be receiving their deliveries in the coming days",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/365986-1.jpg"
+    },
+    {
+      "title": "New parking and tennis courts to make way for STEM block",
+      "link": "https://www.manxradio.com/news/isle-of-man-news/new-parking-and-tennis-courts-to-make-way-for-stem-block/",
+      "published": "2026-12-27T12:52:14+00:00",
+      "summary": "The new sites are to the north of the school",
+      "source": "Manx Radio",
+      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/365224-1.jpeg"
+    },
+    {
       "title": "PO Box price rise needed to meet new rules",
       "link": "https://www.three.fm/news/isle-of-man-news/po-box-price-rise-needed-to-meet-new-rules/",
       "published": "2026-12-27T11:55:00+00:00",
@@ -53,14 +101,6 @@
       "summary": "The Beatles and Tony Christie collaborator moved to the Isle of Man in the 1970s",
       "source": "Manx Radio",
       "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/365962-1.jpg"
-    },
-    {
-      "title": "Tributes paid to songwriter and Manx resident Mitch Murray - Manx Radio",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFZOTW5LTnRERXk0Undwa3RmcVBldUVRZ1A1ZXRFWXpJTzhMSFZWYUVKLXZ1RWU0WnpVajhMeENjQ19nRFdOc0RCQTBsUlZ6bElBZ1hGaFFDMVlfNUJQbzRRZHg5Q19oWXV1aHIwS2tOYjNPdnFuQ0k3blBEcXVsVXdHQzU2V1FsVVh5TGoxU0I4Zm44dHlIbGpid2h2Y0ZIWUphcjRvVnFWZWc?oc=5",
-      "published": "2026-12-27T10:16:00+00:00",
-      "summary": "Tributes paid to songwriter and Manx resident Mitch Murray Manx Radio",
-      "source": "Google News",
-      "image": ""
     },
     {
       "title": "Could the autonomous technology sector be the next boost for the Isle of Man economy?",
@@ -565,6 +605,14 @@
       "summary": "There's some good news for ferry passengers travelling back to the Isle of Man on Christmas Eve.",
       "source": "Three FM",
       "image": "https://mmo.aiircdn.com/5/64a2875a7b8c9.jpg"
+    },
+    {
+      "title": "Isle of Man (IOM) (EGNS) live arrivals - Flightradar24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1R2SHhYTlN4cWY2bHR3cDcwbG8xMWxIbTF0OUdsRTRIT2RVSld6LV83S3V0WkFlR2JPS2M1UUZNSW5vOWlycE9DU1F6X3AySUZaRVo2S2xmejVZZ01NMUpnWVV0bFIxQXpBZkdTUXVFeEd5cFFTNXYzdTAzenpWVDVUdkpTd09qRzI2R2paM3pvV2I3T1JubXY3MGt2X2FlZzc4?oc=5",
+      "published": "2026-12-23T10:44:41+00:00",
+      "summary": "Isle of Man (IOM) (EGNS) live arrivals Flightradar24",
+      "source": "Google News",
+      "image": ""
     },
     {
       "title": "Douglas chocolatier closes its doors for good",
@@ -1181,54 +1229,6 @@
       "summary": "The chair of Manx Utilities says a pay award for other government employees agreed last summer wasn't given to his staff.",
       "source": "Three FM",
       "image": "https://mm.aiircdn.com/3/5942601d9d741.jpg"
-    },
-    {
-      "title": "Island surveillance warrants drop by 12%",
-      "link": "https://www.three.fm/news/isle-of-man-news/island-surveillance-warrants-drop-by-12/",
-      "published": "2026-12-20T16:00:00+00:00",
-      "summary": "The Island's surveillance commissioner says the number of warrants issued last year fell by 12 per cent.",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/60cc805170384.jpeg"
-    },
-    {
-      "title": "Improvements to be made to administration of reserved parking",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/improvements-to-be-made-to-administration-of-reserved-parking/",
-      "published": "2026-12-20T12:05:36+00:00",
-      "summary": "DoI to consider whether carers and non-resident relatives could apply for a space",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/363289-1.jpg"
-    },
-    {
-      "title": "MHK asks if government visited people who didn't complete census",
-      "link": "https://www.three.fm/news/isle-of-man-news/mhk-asks-if-government-visited-people-who-didnt-complete-census/",
-      "published": "2026-12-20T12:00:00+00:00",
-      "summary": "How much effort did the government make to visit people who hadn't completed this year's census?",
-      "source": "Three FM",
-      "image": "https://mmo.aiircdn.com/5/6acce757cf0d1e90d84.jpg"
-    },
-    {
-      "title": "Security issues block airport question",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/security-issues-block-airport-question/",
-      "published": "2026-12-20T12:00:00+00:00",
-      "summary": "More than one in six trays scanned over past 18 months needed further checks.",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/363657-1.jpeg"
-    },
-    {
-      "title": "Applications open for Baton of Hope bearers",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/applications-open-for-baton-of-hope-bearers/",
-      "published": "2026-12-20T11:59:00+00:00",
-      "summary": "31 January is the deadline to apply",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/361960-1.png"
-    },
-    {
-      "title": "Island charity names Olympic medallist as first ambassador",
-      "link": "https://www.manxradio.com/news/isle-of-man-news/island-charity-names-olympic-medallist-as-first-ambassador/",
-      "published": "2026-12-20T10:15:00+00:00",
-      "summary": "Bruce Mouat to help raise awareness of Isle of Pride",
-      "source": "Manx Radio",
-      "image": "https://s3-eu-west-1.amazonaws.com/manxradionews/363944-1.jpeg"
     }
   ]
 }
